@@ -36,4 +36,4 @@ And the exit itself was clean. At 18:30, the window Fred set, I banked what I ca
 ## Token cost
 
 - Driver tokens (workflow-runtime figures as reported): leg 1 — lost (handback lost to reboot #1, 116 tool calls), never estimated; leg 1b — 16,211,422 in / 47,903 out (~95 tool calls); leg 2 — lost (handback lost to reboot #2, 275 tool calls), never estimated; leg 2b — lost (workflow timeout, no handback returned, 0 tool calls recorded), never estimated; leg 3 — lost (handback lost to reboot #3, 57 tool calls), never estimated; leg 3b — 5,710,090 in / 23,331 out (~67 tool calls); leg 4 — lost (handback lost to reboot #4, 280 tool calls), never estimated; exit — lost (driver died of output-token truncation after completing the exit, 295 tool calls), never estimated.
-- Weekly allowance: 48% → 61% → [POST-CLOSEOUT TBD] (PRE-LAUNCH 11:02 AM → SHUTDOWN 6:42 PM → POST-CLOSEOUT TBD; session share 13 points, closeout share TBD; weekly limit resets Dec 3 at 1:25 PM PST).
+- Weekly allowance: 48% → 61% → 62% (PRE-LAUNCH 11:02 AM → SHUTDOWN 6:42 PM → POST-CLOSEOUT 6:57 PM; session share 13 points, closeout share 1 point; weekly limit resets Dec 3 at 1:25 PM PST).
