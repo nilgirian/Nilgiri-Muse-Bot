@@ -33,7 +33,7 @@ LESSONS_LEARNED.md in case a new `consider` liar appears.
 | Mob | Where | What happened | Level when listed |
 |-----|-------|---------------|-------------------|
 | Angry drone bee | Bee Hive entrance | Killed the bot | L2 (session 9, 2026-09-27) |
-| Fluffy the baby dragon | Inside the West Gate; the Field | `consider` (L4): "higher level than you / envision your entrails spread about the room" | L4 (session 20, 2026-09-29) |
+| Fluffy the baby dragon | Inside the West Gate; the Field; north Wall Road / Alley at Levee | `consider` (L4): "higher level than you / envision your entrails spread about the room" | L4 (session 20, 2026-09-29). Session 125 (L9, 2026-11-30): re-considered, still "higher level than you / You would probably die" — never engage. |
 | Brown bear | Heavy jungle | Killed the bot | L2 (session 9, 2026-09-27) | Session 112 (L8): a bear attacked UNPROVOKED on the light-forest trail (Hills fringe), one rake for 25 HP, Testudo HP 122 → 48, fled after a PANIC-failed flee. Still not fought to a finish; fringe bears hit as hard as ever — do not engage. |
 | Tarantulas | Heavy jungle | Killed the bot | L2 (session 9, 2026-09-27) |
 | Three-point horned stag | Hills and Plains (forest edge) | `consider` read too strong; left alone, never fought | L2 (session 7, 2026-09-27) |
