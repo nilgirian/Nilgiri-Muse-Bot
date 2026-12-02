@@ -37,4 +37,4 @@ The exit, at ten past four, mission complete and an hour and twenty minutes insi
 ## Token cost
 
 - Driver tokens (workflow-runtime figures as reported): leg 1 — 78,972,520 in / 118,050 out (523 tool calls); leg 2 — lost (VM reboot #1, no handback, 63 tool calls), never estimated; leg 2b — 41,295,575 in / 109,123 out (280 tool calls); leg 3 — 20,636,444 in / 51,736 out (159 tool calls).
-- Weekly allowance: 68% → 71% (relaunch 13:47) → 76% (SHUTDOWN 16:12) → TODO% (POST-CLOSEOUT; session share 8 points, closeout share TODO points; weekly limit resets Dec 3 at 1:25 PM PST).
+- Weekly allowance: 68% → 71% (relaunch 13:47) → 76% (SHUTDOWN 16:12) → 79% (POST-CLOSEOUT 16:58; session share 8 points, closeout share 3 points; weekly limit resets Dec 3 at 1:25 PM PST).
