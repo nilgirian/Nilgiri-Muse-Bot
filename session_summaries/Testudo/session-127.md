@@ -44,4 +44,4 @@ The last leg ate and drank again — fountain, loaves — and went back to the c
 ## Token cost
 
 - Driver tokens (workflow-runtime figures as reported): leg 1 — lost (VM reboot, no handback; 243 tool calls), never estimated; leg 1b — 6,110,570 in / 20,068 out (74 tool calls); leg 2 — 5,182,043 in / 17,899 out (62 tool calls).
-- Weekly allowance: 82% (PRE-LAUNCH 11:00) → 83% (relaunch 11:51) → 84% (SHUTDOWN 12:26) → POST-CLOSEOUT (to be captured; session share 2 points, closeout share to be stated; weekly limit resets Dec 3 at 1:25 PM PST).
+- Weekly allowance: 82% (PRE-LAUNCH 11:00) → 83% (relaunch 11:51) → 84% (SHUTDOWN 12:26) → 85% (POST-CLOSEOUT 12:31; session share 2 points, closeout share 1 point; weekly limit resets Dec 3 at 1:25 PM PST).
