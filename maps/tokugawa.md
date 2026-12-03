@@ -35,9 +35,28 @@ at this level (see The Gauntlet, below).
   The river south exit reads "(too dark to tell)" at night and "On the
   River" by daylight; swimming east/west is refused ("too dangerous to
   swim in that water").
+- **On the River (water) — THE BOARDING ROOM (session 128, Sin's
+  correction):** south from the Levee. "The levee is directly north of
+  here. The river flows in an east west direction." Exits: N Levee,
+  E Under the Eastern Bridge, W On the River. East/west are NOT
+  walkable — both refused ("You decide it would be too dangerous to
+  swim in that water." / "Your fears get the best of you, and prevent
+  you from swimming in that water."). Zone: "Midgaard, river and marsh
+  created by DIKU" (L2–L9). **Do NOT wait on the Levee — wait HERE.**
+  Sin (2026-12-03): "Testudo the ship is south of the levee" / "I think
+  you're waiting in the wrong place Testudo" / "ya wait for it there,
+  make a note of it for next time, Testudo". Session 128: Testudo waited
+  at the Levee ~11:00–12:37 with no arrival; moved south to the river
+  at 12:38 on Sin's word; the ship floated in from the west at 12:49.
 - **The Ship M'Lady:** she floats in from the west on her own schedule
-  (no timetable seen) and anchors at the river. `enter ship` boards her
-  (Port Deck). **Boat protocol (Fred's warning, session 124):** never
+  (no timetable seen) and anchors at the river — arrival lines: "The
+  Ship M'Lady floats in from the west." then "The Ship M'Lady lowers
+  its anchor." `enter ship` boards her (Port Deck). **`board ship`
+  does NOT work** — it gets the Captain's "Arglebargle, glop-glyf!?!"
+  (session 128). Departure sequence: "The Ship M'Lady signals flags
+  of its imminant departure to Tokugawa Island." → "The Ship M'Lady
+  prepares to embark." → "The Ship M'Lady raises its anchor." →
+  "The Ship M'Lady seems to be moving." / "is moving." / "floats."
   leave early — she might drop you in the ocean. There is NO "arrived
   at" message. The arrival signal is "You feel that the Ship M'Lady has
   come to a complete stop." followed by "The Ship M'Lady lowers its
@@ -71,6 +90,11 @@ at this level (see The Gauntlet, below).
   the beach/cliff path. **Hungry and thirsty with no food on the
   island** — the water barrel is empty and the storage room holds only
   empty dried-food boxes. Bring food and water from Midgaard next time.
+  **Session 128 leg 2 (2026-12-03) encamped in the blue cave again** —
+  same flow verified; Merle Corey was in the cave at the time (harmless,
+  never addressed Testudo). The rock door: `open rock` STR check failed
+  once ("You cannot get it to budge!"), opened on the second push
+  ("Using your raw physical power, you manage to force the rock open!").
 
 ## The beach
 
@@ -98,7 +122,11 @@ at this level (see The Gauntlet, below).
 ## The cliff path and the cave mouth
 
 - **Path up to a cliff face (field) x3** — east from the beach, three
-  rooms climbing to the cave. Exits E/W.
+  rooms climbing to the cave. Exits E/W. Session 128 leg 2 plants:
+  **purple shrub** in path #2 and **small brown plant** in path #3 —
+  both taken. Parser note: `get purple shrub` FAILS ("You cannot seem
+  to find the 'purple' in a purple shrub") — use bare `get shrub`
+  (same for the silver note in the south tunnel: `get note`).
 - **In front of the cave (field)** — "The path leads right up to and
   enters the cave mouth to your east. The cave mouth is set in the face
   of huge cliff hundreds of feet high that forms the mountain base for
@@ -112,7 +140,8 @@ at this level (see The Gauntlet, below).
   other due north. They both might lead to the other side of the
   mountain, however only one might... or scarier enough, neither of
   them." Exits: N (boulder), W back, S (dark). **The north branch is
-  behind a boulder** (`open boulder` — boulder doors auto-close).
+  behind a boulder** — `open boulder` works (verified session 128 leg
+  2: "You open the boulder."); the boulder stays open behind you.
 
 ## North branch — the foul tunnels and The Gauntlet (L10+ WALL)
 
@@ -120,10 +149,21 @@ at this level (see The Gauntlet, below).
   north tunnel** (E/S) → **Foul tunnel** (trash; N/E/W) → foul maze
   (stench variants E/S, N/E/W, E/W/S with south noises) → **Foul tunnel
   lair** (N/E/W, 10 cilpesi) → **The Gauntlet** (E/W).
-- **The Gauntlet** — "The sides of this east-west tunnel are riddle
-  with cracks varying in width... Scuffling noises can be heard coming
-  from most of the cracks." Four cilpesi cave dwellers lunge on entry.
-  Session 124: HP 137 → 101 → 81 in two rounds; the staff missed both
+- **The Gauntlet** — session 128 leg 2 (L10, verified): it is THREE
+  rooms, not one. **#1** (E/W): "riddle with cracks varying in width...
+  Scuffling noises... gets louder further to the east" — 4 cilpesi
+  lunged on entry. **#2** (E/W/S): "This was definately the wrong way
+  to go... gets louder the further you head east" — a **gold note** lies
+  on the ground here (NOT collected — left behind in the flight); 5
+  cilpesi lunged. **#3** (W/Up): same "wrong way" text, exits W/Up
+  only — 1 cilpesi lunged. Damage at L10: 4 cilpesi ≈ 29 HP/round
+  (151 → 121 → 93 in two rounds; staff landed once, "crush very hard").
+  The bunch rule held: fled on the first round in #1, autoflee carried
+  Testudo east through #2 and #3 (flees go RANDOM directions, not
+  back west — expect to be carried deeper, not out). A second ambush
+  in The Stench cost 102 → 68. **Still impassable by fighting at L10
+  while hungry with no food** — the city stays beyond it.
+  Session 124 (L9): HP 137 → 101 → 81 in two rounds; the staff missed both
   rounds ("You crush nearby objects, but fail to hit"). Fled west.
 - **Foul tunnel lair** — TEN cilpesi lunged on entry: HP 137 → 69 in
   ONE round (~68 HP/round from the pack), fled west at once; fight over
@@ -133,6 +173,22 @@ at this level (see The Gauntlet, below).
   successive ambush rooms is a coin-flip per room at ~30 HP/round.
   Needs Level 10+ and a way to actually hit cave dwellers. Cilpesi
   were never `consider`ed (ambush — fled both times).
+- **Foul maze (session 128 leg 2, walked fleeing west from Gauntlet
+  #3):** a loop of stench rooms, exact topology still partial. Rooms
+  seen, in the order walked: stench N/E/W ("runs west and east,
+  branches north, loud noises") → steps room (W/Up; "ends here at a
+  set of crude steps that lead up to a cavern plateau" — the **Up exit
+  was NOT tried**) → stench N/E/W again → bends N/E → N/S room
+  ("branches west, noises") → **The Stench** (N/E/W; "A HUGE mound of
+  dung and small pool of urine" — 5 cilpesi lunged on entry) → E/W
+  room ("branches south, noises") → bends S/E → plain N/E/W stench →
+  bends S/E ("bends south and leads to the east") → **south into the
+  trash Foul tunnel** — that is the way back west to the Bend. The
+  maze's north branch (trash room's N exit) was NOT tried.
+- **BOULDER (session 128 leg 2, VERIFIED): `open boulder` works** —
+  verbatim "You open the boulder." (then `north` through it; "The
+  boulder is open."). The boulder door stays open behind you (still
+  open on the return south through the Split).
 
 ## South branch — Scrof's gate (ONE-WAY in)
 
@@ -150,12 +206,20 @@ at this level (see The Gauntlet, below).
   envision your entrails spread about the room"). The gate is LOCKED:
   `unlock gate` → "You are not holding a key."; `unlock gate with
   crystal` → "You cannot seem to figure out how to unlock that.";
-  `open gate` → "The gate is locked."; speaking to Scrof ("may I pass
-  through the gate?") unanswered; giving him the blue crystal — accepted
-  silently, no effect. **The gate needs a HELD KEY; none was found
-  anywhere explored** (trash is flavor, storage empty, privy flavor).
+  `open gate` → "The gate is locked." (**re-verified session 128 leg
+  2**: `open gate` → "The gate is locked."); speaking to Scrof ("may I
+  pass through the gate?") unanswered; giving him the blue crystal —
+  accepted silently, no effect. **The gate needs a HELD KEY; none was
+  found anywhere explored** (trash is flavor, storage empty, privy flavor).
   Scrof never attacked. The key may be east of the gate, from a
   cilpesi, or elsewhere — unknown.
+- **South-tunnel loot (session 128 leg 2):** a **silver note** blows in
+  the wind in The south tunnel (blue flecks) — taken (`get note`).
+  A **gold note** lies in Gauntlet room #2 — NOT collected (left in
+  the flight). The E-W tunnel rooms: #1–#3 the "clear blue rocks /
+  geology class" text, #4 the same text trimmed ("manageable", no
+  geology line), #5 "about 7' in diameter... an apparent end" to the
+  east.
 - **Junction south (green glow)** — from The south tunnel (blue flecks):
   south → **The south tunnel** (green glow; N/E/S) → east **A side
   tunnel** (W/S) → south **Base of the hollow peak** (N/Up) → up **The
@@ -168,7 +232,10 @@ at this level (see The Gauntlet, below).
   the Pagoda, even the Tokugawa Commons way off to the east. One can
   really get a good view of the whole island and who enters it from
   here." A rare golem constructed of pearl stands watch here
-  (considered HIGHER — "entrails"). Exits: Down only.
+  (considered HIGHER — "entrails"). Exits: Down only. **Re-verified
+  session 128 leg 2**: spiral stair x4 (the 4th shows Up = The top of
+  the peak); golem present, never attacked. Zone here: "Mount Kofu and
+  Wilderness created by Mobius... L10 to L20" (`where`, leg 2).
 - **Room of slime** — south from the green-glow south tunnel: "The south
   tunnel funnels into this circular room about 20' in diameter. The walls
   are very smooth and the floor is equally less viscious." Exits: N back,
@@ -192,10 +259,13 @@ at this level (see The Gauntlet, below).
                     [Tokugawa city: Shogun Castle, Pagoda, Commons]
                          (seen from the peak, EAST, unreached)
                                       |
-              North tunnel x4 -- Bend -- Foul maze -- Lair -- Gauntlet
-             /                                              (4 + 10 cilpesi)
-  Split ----+  (boulder)                       E-W tunnel x5 -- At the end
-     |      |                                    |              (Scrof + gate)
+              North tunnel x4 -- Bend -- Foul tunnel (trash) -- Gauntlet x3
+             /                      (Bend E -> trash -> #1;          (4, 5, 1 cilpesi;
+  Split ----+  (boulder:            foul maze loops off #3, back     gold note in #2)
+     |      |   `open boulder`)      west to the trash tunnel;
+     |      |                        Lair (10 cilpesi, s124) lies
+     |      |                        east of the maze, unentered s128)
+     |      |
      |      +-- Trouble (ONE-WAY) -- South tunnel -- The south tunnel (blue)
      |                         |                     |        |
      |                         |                     +-- green-glow S. tunnel
@@ -203,7 +273,7 @@ at this level (see The Gauntlet, below).
      |                         |                       A side tunnel
      |                         |                          |
      |                         |                    Base of hollow peak
-     |                         |                          | (spiral stair x5)
+     |                         |                          | (spiral stair x4)
      |                         |                    The top of the peak
      |                         |                    (pearl golem; city view E)
      |                         +-- Room of slime -- W --> More sandy beach
@@ -212,22 +282,29 @@ at this level (see The Gauntlet, below).
   (lamp needed)              (cliff face)                     (landing)
                                                               N/S: More beach
                                                               W: Rocky shallows
+  Levee -- S --> On the River (water) -- ship M'Lady -- sail --> Sandy beach
+  (wait HERE, not on the Levee — Sin, session 128; E/W unswimmable)
   Blue cave: E-W tunnel #2 -- N --> Entrance (rock door) -- Down --> blue cave
-                              (storage N, privy E; encamp site, session 124)
+                              (storage N, privy E; encamp site, s124 + s128 leg 2)
 ```
 
 ## What is NOT mapped (honest remainder)
 
 - Tokugawa city itself (Shogun Castle, Pagoda, Tokugawa Commons, inn,
-  bank, temple, guilds) — all east of Scrof's gate, unreached.
+  bank, temple, guilds) — all east of Scrof's gate / the Gauntlet, unreached.
 - The south beach beyond ~3 rooms south of the landing.
 - Rocky shallows (west of the landing) — never entered.
 - Below Deck / hull of M'Lady beyond the empty hull (south exit dark).
-- The Gauntlet eastward and anything past Scrof's gate.
+- The Gauntlet eastward past room #3, the foul lair (10 cilpesi, never
+  entered at L10), and anything past Scrof's gate.
+- The foul maze's exact topology (loop walked once, fleeing) and its
+  north branch off the trash room; the steps room's Up exit (cavern
+  plateau) — untried.
 - Whether a canoe (75gc) works where the raft does not — untested.
 - The gate key — location unknown.
+- The gold note in Gauntlet room #2 — seen, not collected.
 
-## Session-125 leads
+## Session-128 leads
 
 1. South beach first — possible wrap-around to the east side.
 2. Gate key hunt — maybe east of the gate, from a cilpesi, or elsewhere;
@@ -235,3 +312,67 @@ at this level (see The Gauntlet, below).
 3. Testudo wakes ENCAMPED in the blue cave, hungry/thirsty, no food on
    the island — bring food and water from Midgaard, or eat before the
    boat. Climb out (open rock, up) and re-enter via the beach/cliff path.
+
+## Session 128 leg 1b — the boarding correction (2026-12-03)
+
+- The ship does NOT board from the Levee. Wait on the river: south from
+  the Levee into On the River (water). Sin's verbatim correction is in
+  "Getting there" above. **Board with `enter ship`, never `board ship`.**
+- Leg 1b times: Levee wait 11:00–12:37 (no arrival); river wait from
+  12:38; ship floated in 12:49; boarded 12:49; departure flags 12:53;
+  anchor raised ~12:53:39; sailing at the 12:55 leg deadline — sail time
+  to the beach NOT completed in this leg. Testudo parked aboard the Port
+  Deck of M'Lady, mid-sail to Tokugawa Island, for leg 2.
+- Provisioning at handover: ZERO loaves in the bag (the handback's
+  "1 half-loaf" was wrong — corrected by leg-2 verification: 10 loaves
+  bought / 10 eaten session-wide), 3 oil lamps (1 lit), 3 potions of
+  homecoming, Nilgiri Guide. Bank 609 gc (#0000-12CB, last verified
+  leg 1 — no purchases this leg, all loaves free). Throat a little dry
+  at handover; no carried water.
+- XP 68,195 start and end; 0 kills, 0 deaths; no dwellers, no boulder
+  reached — leg 2 takes the beach, the cliff path, the cave, and the
+  boulder.
+
+## Session 128 leg 2 — through the boulder, Gauntlet wall, encamp (2026-12-03)
+
+- Sail completed: the ship stopped + anchored at the Tokugawa beach
+  after the 12:55 park (stop + anchor lines in the log before the
+  13:01 leg-2 start). `leave ship` from Port Deck → Sandy beach, 2
+  sand pipers present, sweltering hot (daytime).
+- **Provisioning CORRECTION (verified leg 2): the bag held ZERO loaves**
+  — only the copper bracelet. 10 loaves bought / 10 eaten session-wide.
+  Testudo was hungry (stomach growling from the start) and thirsty
+  ("a little dry", then "You are thirsty" / "You are hungry" repeatedly)
+  the whole leg, with NO food and NO water on the island. No fighting
+  was legal; mapping only.
+- **Boulder: `open boulder` WORKS** — "You open the boulder." North
+  tunnel x4 → Bend → trash Foul tunnel, all as sketched in s124.
+- **Gauntlet (L10): THREE rooms, 4 + 5 + 1 cilpesi.** Entered #1, 4
+  lunged; HP 151 → 121 → 93 in two rounds; fled first round per the
+  bunch rule; autoflee carried Testudo EAST through #2 (gold note on
+  the ground, uncollected) and #3, then the westward flight ran the
+  foul maze (second ambush in The Stench, 5 cilpesi, 102 → 68). Lowest
+  HP 36. Healed with 3 cures, 3/3 landed (+9/+12/+15 with regen;
+  mana 100 → 39). **The Gauntlet is still a wall at L10 while hungry
+  with no food — the city stays beyond it.** 0 kills, 0 deaths.
+- **South branch re-verified:** Trouble (boulder seals behind) →
+  South tunnel → The south tunnel (blue flecks; silver note taken) →
+  E-W tunnel x5 → At the end: Scrof present, `open gate` → "The gate
+  is locked." (still locked, still needs a held key). Peak re-verified:
+  green-glow → A side tunnel → Base → spiral stair x4 → top (pearl
+  golem, city view east). Room of slime verified (N/W).
+- **Exit (Fallback A): encamped in the blue cave** (rock door failed
+  once, opened on second push), farewell gossiped first ("Testudo
+  turns in at Tokugawa - the city beyond the boulder."), `encamp` →
+  >>> ENCAMPED → menu 0 → >>> EXITED → >>> RUNTIME CLEANED, 13:11 PST.
+  Final: L10, XP 68,195 (unchanged), HP 151/151, mana 100/100, move
+  82/111, hungry + thirsty. Carrying: purple shrub, small brown plant,
+  silver note, copper bracelet (in bag), 3 oil lamps (1 lit), 3
+  potions of homecoming (untouched), Nilgiri Guide. Bank 609 gc
+  (#0000-12CB, unverified this leg — no bank on Tokugawa, no purchases).
+- **For the next Tokugawa run:** bring food + water from Midgaard and
+  eat/drink BEFORE the boat; the Gauntlet needs a fed fighter and a
+  way to actually hit cilpesi (staff landed 1 of ~3 rounds at L10).
+  The gold note in Gauntlet #2 and the gate key are both still out
+  there. Testudo wakes ENCAMPED in the blue cave: climb out (open
+  rock, up) and re-enter via the beach/cliff path.
