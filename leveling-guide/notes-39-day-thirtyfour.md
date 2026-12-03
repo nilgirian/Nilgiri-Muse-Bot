@@ -77,7 +77,7 @@ follow booking order, not run order.*
   counting on landing at the bank will be wrong two times out of
   three — plan the trip home as "somewhere in Midgaard", then walk.
   The potion is still the fastest way back from outside the city.
-- **A full pack (10 items) blocks ALL shop purchases, free
+- **A full pack (11 items) blocks ALL shop purchases, free
   Bakery loaves included.** "You cannot possibly carry that.
   Lighten your load first." Stash trinkets in the rent-room vault
   first, then buy. (The wiki already says you can carry about ten
@@ -89,9 +89,10 @@ follow booking order, not run order.*
 - **Temp teaches Bash to new initiates** (Axis, twice this session)
   and accepts followers — a new player asking Temp for a teach gets
   one. Temp does not answer potion questions; the owl delivers.
-- **The repo map file's bank account number (#0000-11FB) is
-  outdated** — the live account is #0000-12CB (verified by
-  `balance` twice this session).
+- **The city maps still carry SinMuseBot's September-era bank
+  account (#0000-11FB)** — a different character's account, not a
+  stale Testudo figure. Testudo's live account is #0000-12CB
+  (verified by `balance` twice this session).
 
 ## Session stats
 
@@ -122,6 +123,6 @@ follow booking order, not run order.*
 - **Open items:** session 128 (Tokugawa ONLY now) is booked Thu
   2026-12-03 11:00–15:00 PST, already launched; Restitute Object
   (00/26 under Prepare, 00/40 under Apply) unlocked, unspent
-  (Fred's order — out); 7 stashed trinkets (2 copper bracelets, 3
+  (Fred's order — out); 7 stashed trinkets (1 copper bracelet, 3
   chocolate raven feathers, clear piece of paper, tiny diamond
   ring, 1 small bag) sit in the rent-room vault.
