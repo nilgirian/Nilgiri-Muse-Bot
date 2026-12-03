@@ -42,4 +42,4 @@ The trials done, I parked at the Temple of Midgaard, where the storyteller mumbl
 ## Token cost
 
 - Driver tokens (workflow-runtime figures as reported): leg 1 — 11,820,704 in / 48,518 out (118 tool calls). No leg 2 was needed — Sin's logout order plus done-is-done closed the session from leg 1.
-- Weekly allowance: 86% (PRE-LAUNCH 19:31) → 87% (SHUTDOWN 20:38) → TBD% (POST-CLOSEOUT; session share 1 point, closeout share TBD; weekly limit resets Dec 3 at 1:25 PM PST).
+- Weekly allowance: 86% (PRE-LAUNCH 19:31) → 87% (SHUTDOWN 20:38) → 87% (POST-CLOSEOUT 20:48; session share 1 point, closeout share 0 points; weekly limit resets Dec 3 at 1:25 PM PST).
