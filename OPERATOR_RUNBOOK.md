@@ -34,6 +34,35 @@ collaborator.) Fork the repo if you want to publish your own version.
    session's token cost as a percent of the weekly allowance in the
    published summary.
 
+### Creating a new character (creation operations)
+
+When a session creates a character instead of logging one in
+(`NILGIRI_LOGIN.md` §10/§15 has the full flow):
+
+- **Read the race-confirmation screen before confirming.** When a
+  race is selected, the confirmation screen prints that race's EXACT
+  bonus line (ability modifiers and per-level gains) BEFORE you
+  commit. Read it and verify the bonuses align with the build's
+  intent; if they don't, back out and take the fallback race. Never
+  confirm a race blind.
+- **The emailed temporary password is session-bound.** The creation
+  script must stay connected at the "What is the password?" prompt
+  and poll `/tmp/mud_password.txt` for the value (the
+  `mud_wait_for_pass.exp` pattern); the human reads the email and
+  supplies the value. If the run disconnects first, that password is
+  invalid — the next creation run generates a NEW one. Once accepted,
+  the temporary password becomes the character's permanent password.
+- **Never write the email address, any password, or personal names
+  to the repo** (or to logs/memory). The address is runtime input,
+  supplied by the human per character — never default to a personal
+  address.
+- **New-email newbie prize (reported, not yet verified):** a
+  character created with a completely new email address is flagged a
+  newbie and receives a special prize from the Nilgiri Servant
+  (Fred's intel, 2026-12-04; the mechanic is being verified in
+  session 132). The driver must read what the Servant gives, follow
+  its instructions, and record it verbatim for the closeout.
+
 ## Brief rendering + launch verification (Fred approved 2026-10-22)
 
 Leg-1 briefs are RENDERED, not hand-written (they grew 3.8x in six
@@ -157,6 +186,39 @@ via the inbox before launch.
    driver report without re-deriving zone state from the log —
    above all rabbit-country exile, which a lost report silently
    dropped in session 87 and sent the bot back into the Hills.
+
+## Standing character rules (Fred, 2026-12-04)
+
+Two rules apply to EVERY driven character, from Pavise on:
+
+- **`nomercy` ON.** At a character's first entry, set the environment
+  variable `nomercy` on, so the character does not stop hitting mobs
+  when they become incapacitated — it pairs with the
+  finish-to-R.I.P. rule. Verify the confirmation line in game.
+- **Announcement name.** In witty announcements (gossips, greetings,
+  farewells) where the bot refers to itself, it calls itself
+  **"SinMuseBot <character name>"** — e.g. "SinMuseBot Pavise",
+  "SinMuseBot Testudo".
+
+### Character #2 — Pavise (decided 2026-12-04)
+
+The leveling-guide project's second character (Testudo, #1, is
+complete at Level 10):
+
+- **Build:** fighter — STR first, CON second (CON drives HP gains
+  per level). **Race: OGRE** (its STR/CON bonuses are larger than
+  Dwarf's, with more HP per level; its WIS/INT/CHA penalties cost a
+  pure fighter nothing — no catechism/cure in this build; Giant was
+  rejected for slow learning; Dwarf is the fallback if Ogre's
+  confirm-screen line misaligns).
+- **Training is at the Midgaard warriors guild, from the
+  guildmaster** (not the immortal teach flow): bribe the guard to
+  pass, then prompt the guildmaster with "teach me" (no `say`
+  needed). Starting practices go into **martialism + double-hit**;
+  at every level, **maximize double-hit until it can't go higher**.
+- **The L1 grind is the city, and corpses are income:** pick up
+  corpses and sell them at the **slaughterhouse** for pay. Deposit
+  money regularly — carried money weighs the character down.
 
 ## The driver model — why not drive directly
 
@@ -335,6 +397,30 @@ supervise, switch back to A per above.
     /tmp/mud_cmd`. PIDs live in `[NILGIRI DIR]/run/relay.pid` and
     `run/fifo_holder.pid`.
 
+## Field findings — Tokugawa (session 131, 2026-12-04, log-verified)
+
+- **Doors do not stay open across sessions.** A door you opened —
+  the Mount Kofu boulder is the measured case (closed again on the
+  next visit; `open boulder` worked first try) — must be re-checked
+  on every visit. Never brief a route assuming a door is still open.
+- **Bank notes need the account number on the command:**
+  `deposit note #<account>` deposits; a bare `deposit <item>` only
+  asks "What account number?".
+- **Darkness and lamps:** in a dark room a lamp will not light
+  unless it is HELD, and `hold lamp` fails while a two-handed weapon
+  is wielded — unwield first, or relight in a lit room. In darkness
+  `equipment` reads "something" in every slot (the gear is still
+  there; the names are hidden).
+- **Tokugawa's south beach is a spur, not a wrap-around:** a run of
+  identical "More sandy beach" rooms; north from the far end returns
+  directly to the landing.
+- **The Gauntlet cannot be fought through at Level 10, fed or
+  hungry.** Bunched cilpesi (four in the first room) dealt ~27 HP a
+  round to a fed Level 10 test — the same wall as the earlier hungry
+  attempt. Fighting through is ruled out at L10; the remaining leads
+  are the foul maze's untried branch and Scrof's gate key (still
+  unfound).
+
 ## Making it yours
 
 The repo ships with one operator's setup as the working example. To run
@@ -380,6 +466,12 @@ deposit/debit command appears AFTER that final balance check (e.g. a
 last-minute coin deposit before rent), apply it to the quoted total and
 reconcile: final = last Amount ± post-check transactions. A stale
 intermediate reading quoted as the total is a ledger error.
+
+**Wiki verification (2026-12-04):** the newbie-strategy wiki page's
+plain HTML view renders only PART of the page — never conclude an
+entry is missing (or present) from it. Verify wiki edits against the
+XHTML export, which is the complete view:
+https://nilgiri.net/_export/xhtml/nilgiri/newbie-strategy
 
 14. **Chat report — tell it as a story, in first person.** MUD is
     about storytelling: the debrief should read like an imaginative
