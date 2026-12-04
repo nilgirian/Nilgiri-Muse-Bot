@@ -189,7 +189,7 @@ via the inbox before launch.
 
 ## Standing character rules (Fred, 2026-12-04)
 
-Two rules apply to EVERY driven character, from Pavise on:
+Three rules apply to EVERY driven character, from Pavise on:
 
 - **`nomercy` ON.** At a character's first entry, set the environment
   variable `nomercy` on, so the character does not stop hitting mobs
@@ -199,6 +199,12 @@ Two rules apply to EVERY driven character, from Pavise on:
   farewells) where the bot refers to itself, it calls itself
   **"SinMuseBot <character name>"** — e.g. "SinMuseBot Pavise",
   "SinMuseBot Testudo".
+- **Deposits are mid-session, not an end-of-session sweep**
+  (clarified 2026-12-04). Whenever the character has picked up gems,
+  notes, or coins, deposit them during the session whenever he
+  returns to or passes through Midgaard and goes by the Bank — keep
+  carried weight low throughout the game. (Bank before renting still
+  stands: rent refuses valuables.)
 
 ### Character #2 — Pavise (decided 2026-12-04)
 
@@ -217,8 +223,10 @@ complete at Level 10):
   needed). Starting practices go into **martialism + double-hit**;
   at every level, **maximize double-hit until it can't go higher**.
 - **The L1 grind is the city, and corpses are income:** pick up
-  corpses and sell them at the **slaughterhouse** for pay. Deposit
-  money regularly — carried money weighs the character down.
+  corpses and sell them at the **slaughterhouse** for pay. Deposits
+  follow the standing rule above: gems, notes, and coins go to the
+  Bank mid-session, whenever he passes through Midgaard — carried
+  money weighs the character down.
 
 ## The driver model — why not drive directly
 
