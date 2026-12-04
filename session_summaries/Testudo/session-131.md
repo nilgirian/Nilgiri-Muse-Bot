@@ -57,4 +57,4 @@ I gossiped the farewell — "Testudo turns in at Tokugawa - the city beyond the 
 ## Token cost
 
 - Driver tokens: leg 1 — LOST (99 tool calls, no handback, no figures; never estimated). Leg 2 — 4,902,209 in / 20,565 out (56 tool calls), as reported by the workflow runtime at handback; no durable record of these figures survives in the workspace, so they stand as reported, unverified — not re-derived and not estimated.
-- Weekly allowance: 3% (PRE-LAUNCH 11:44) → 5% (SHUTDOWN 12:45) → [POST-CLOSEOUT]; session share 2 points; closeout share to be read after the closeout. A second PRE-LAUNCH reading of 4% was logged at the 12:23 relaunch (the relaunch writes its own line). Weekly limit resets Dec 10 at 1:25 PM PST.
+- Weekly allowance: 3% (PRE-LAUNCH 11:44) → 5% (SHUTDOWN 12:45) → 8% (POST-CLOSEOUT 13:45); session share 2 points; closeout share 3 points. A second PRE-LAUNCH reading of 4% was logged at the 12:23 relaunch (the relaunch writes its own line). Weekly limit resets Dec 10 at 1:25 PM PST.

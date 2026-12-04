@@ -150,6 +150,7 @@ budget. Leg-1 driver tokens lost, never estimated.*
 - **Token cost:** driver tokens leg 1 LOST; leg 2 — 4,902,209 in /
   20,565 out (56 tool calls) as reported by the workflow runtime,
   unverified. Weekly allowance 3% (PRE-LAUNCH 11:44) → 5%
-  (SHUTDOWN 12:45) → [POST-CLOSEOUT]; session share 2 points. A
+  (SHUTDOWN 12:45) → 8% (POST-CLOSEOUT 13:45); session share 2
+  points, closeout share 3 points. A
   second PRE-LAUNCH reading of 4% was logged at the 12:23 relaunch.
   Weekly limit resets Dec 10 at 1:25 PM PST.
