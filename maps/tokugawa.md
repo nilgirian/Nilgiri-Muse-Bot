@@ -8,9 +8,11 @@ DIKU. L2 to L9" (On the River). **The city of Tokugawa was NOT
 reached.** From the top of the peak you can see the Shogun Castle and
 the Pagoda, even the Tokugawa Commons way off to the east — beyond the
 mountain, behind Scrof's locked gate. No inn, bank, temple, or guild
-was found anywhere on the west beach or in the mountain. The south
-beach beyond ~3 rooms south of the landing is UNEXPLORED. Testudo is
-Level 9 in a Level 10–20 zone: the mountain's east passages are a wall
+was found anywhere on the west beach or in the mountain. **The south
+beach is a probed spur (session 131):** six identical More sandy beach
+rooms south of the landing, and north from #6 returns DIRECTLY to the
+landing — no wrap-around to the east side in six rooms. Testudo is
+Level 10 in a Level 10–20 zone: the mountain's east passages are a wall
 at this level (see The Gauntlet, below).
 
 ## Getting there — the cart home, the Levee, the boat
@@ -95,6 +97,12 @@ at this level (see The Gauntlet, below).
   never addressed Testudo). The rock door: `open rock` STR check failed
   once ("You cannot get it to budge!"), opened on the second push
   ("Using your raw physical power, you manage to force the rock open!").
+  **Session 131 leg 2 (2026-12-04) encamped in the blue cave a third
+  time** — mission-complete retirement after the fed Gauntlet test; the
+  climb OUT in leg 1 opened the rock on the FIRST push ("You open the
+  rock."), the climb back IN via the south branch needed the second push
+  again. The rock is variable push to push — expect one failure, be
+  glad of a first-push open.
 
 ## The beach
 
@@ -110,10 +118,13 @@ at this level (see The Gauntlet, below).
   Snow flurries; "It is absolutely frigid."
 - **More sandy beach (field)** — a long north/south chain of identical
   rooms. **The rooms do NOT reverse cleanly** — verify with `look`,
-  do not batch blindly. The south chain beyond ~3 rooms south of the
-  landing is UNEXPLORED (session-125 lead: possible wrap-around to the
-  east side). The Room of slime's west crack comes out at a More sandy
-  beach room 1 south of the landing.
+  do not batch blindly. **Session 131 probed six rooms south of the
+  landing and found a SPUR, not a chain: north from room #6 returns
+  DIRECTLY to the Sandy beach landing.** Every room's north exit is
+  labelled "Sandy beach". No mobs, no features, no variation, no
+  wrap-around to the east side in six rooms (the session-125 lead is
+  not supported). The Room of slime's west crack comes out at a More
+  sandy beach room 1 south of the landing.
 - **Mobs:** sand piper (considered: lower level, easy battle — NOT
   engaged, recon + hungry). Merle Corey — wandering, "languishes in
   his prison / glows with a bright light / surrounded by a translucent
@@ -146,9 +157,11 @@ at this level (see The Gauntlet, below).
 ## North branch — the foul tunnels and The Gauntlet (L10+ WALL)
 
 - **North tunnel x4** (N/S, one "bends eastward" variant) → **Bend in
-  north tunnel** (E/S) → **Foul tunnel** (trash; N/E/W) → foul maze
-  (stench variants E/S, N/E/W, E/W/S with south noises) → **Foul tunnel
-  lair** (N/E/W, 10 cilpesi) → **The Gauntlet** (E/W).
+  north tunnel** (E/S) → **Foul tunnel** (trash; N/E/W) → **The Gauntlet**
+  (E/W) — **session 131: the Foul tunnel's east exit goes DIRECTLY into
+  Gauntlet #1; the foul maze is reached WEST from Gauntlet #3, not
+  between them.** The foul maze (stench variants) and the **Foul tunnel
+  lair** (N/E/W, 10 cilpesi) lie beyond Gauntlet #3 to the west.
 - **The Gauntlet** — session 128 leg 2 (L10, verified): it is THREE
   rooms, not one. **#1** (E/W): "riddle with cracks varying in width...
   Scuffling noises... gets louder further to the east" — 4 cilpesi
@@ -163,6 +176,23 @@ at this level (see The Gauntlet, below).
   back west — expect to be carried deeper, not out). A second ambush
   in The Stench cost 102 → 68. **Still impassable by fighting at L10
   while hungry with no food** — the city stays beyond it.
+  **Session 131 leg 2 (2026-12-04) — THE FED TEST: still a wall.**
+  Entered #1 at 151/151 HP, fed (loaf eaten at the beach, fresh score,
+  no hunger signal). 4 cilpesi lunged; 151 → 127 → 93 → 69 in three
+  rounds (~27 HP/round — the same as hungry). Staff 0 hits; one
+  magic-missile proc ("Your staff flashes blue and gold light! / A
+  miagic missile barely slams into a cilpesi cave dweller."). The
+  escape was the NOFLEE autoflee tripping at 69 HP (below 75) in round
+  three — the driver traded three rounds and never typed `flee`, a
+  bunch-rule failure the autoflee covered. **Fed changes nothing.**
+  A **silver note** blows in the wind in Gauntlet #1 (seen on entry,
+  not collected — the room is never safe). 2 cures after the fight,
+  both "no effect" (69% skill, normal variance); regen did the healing.
+  **TOPOLOGY CORRECTION (session 131): the Foul tunnel's east exit
+  goes DIRECTLY into Gauntlet #1** — no foul maze, no lair between.
+  The maze is reached WEST from Gauntlet #3 (session 128's fleeing
+  walk); the lair lies east of the maze. The maze's north branch
+  (from the trash Foul tunnel) remains untried.
   Session 124 (L9): HP 137 → 101 → 81 in two rounds; the staff missed both
   rounds ("You crush nearby objects, but fail to hit"). Fled west.
 - **Foul tunnel lair** — TEN cilpesi lunged on entry: HP 137 → 69 in
@@ -188,7 +218,10 @@ at this level (see The Gauntlet, below).
 - **BOULDER (session 128 leg 2, VERIFIED): `open boulder` works** —
   verbatim "You open the boulder." (then `north` through it; "The
   boulder is open."). The boulder door stays open behind you (still
-  open on the return south through the Split).
+  open on the return south through the Split) **within a session —
+  but it does NOT stay open across sessions: session 131 found it
+  CLOSED on arrival ("The boulder seems to be closed.") and opened it
+  first try. Verify it every visit; never assume.**
 
 ## South branch — Scrof's gate (ONE-WAY in)
 
@@ -252,6 +285,12 @@ at this level (see The Gauntlet, below).
   **The blue cave privy** (W only): a boarded hole; the prisoner is
   flavor, no interactable objects. The blue crystal chunk found in the
   blue cave was GIVEN to Scrof (no effect, not recovered).
+  **Session 131 leg 2 re-verified the south-branch retreat into the
+  cave:** Split → south (scripted boulder seals the intersection
+  behind you) → Trouble in south tunnel → South tunnel → The south
+  tunnel → east-west tunnel x2 (Merle Corey in #1) → north → Entrance
+  to a blue cave → rock door, second push → down → The blue cave.
+  Encamped there a third time (2026-12-04).
 
 ## ASCII sketch (west beach and Mount Kofu — partial, not to scale)
 
@@ -261,10 +300,10 @@ at this level (see The Gauntlet, below).
                                       |
               North tunnel x4 -- Bend -- Foul tunnel (trash) -- Gauntlet x3
              /                      (Bend E -> trash -> #1;          (4, 5, 1 cilpesi;
-  Split ----+  (boulder:            foul maze loops off #3, back     gold note in #2)
-     |      |   `open boulder`)      west to the trash tunnel;
-     |      |                        Lair (10 cilpesi, s124) lies
-     |      |                        east of the maze, unentered s128)
+  Split ----+  (boulder:            foul maze loops off #3, back     gold note in #2;
+     |      |   `open boulder`)      west to the trash tunnel;       silver note in #1;
+     |      |                        Lair (10 cilpesi, s124) lies     fed test s131:
+     |      |                        east of the maze, unentered s128) still a wall)
      |      |
      |      +-- Trouble (ONE-WAY) -- South tunnel -- The south tunnel (blue)
      |                         |                     |        |
