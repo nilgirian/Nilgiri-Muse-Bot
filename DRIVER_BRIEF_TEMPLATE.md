@@ -561,6 +561,13 @@ looks like, what to do with leftover time.]
 - Manage hunger/thirst: [E.g. fountain in Market Square; bakery `buy #3`
   for the free half loaf; manna from inventory]. Check `score` before
   anything risky — never fight hungry or thirsty.
+- **FEAST IN THE CITY (Fred, 2026-12-05 — standing SOP):** whenever you
+  are hungry or thirsty and you are in the city, eat and drink to FULL —
+  feast on the available food and water (Bakery bread and the Market
+  Square fountain where available) and keep eating and drinking until
+  you cannot eat or drink any more. One loaf is not a top-up: satiety
+  is measured in game time, so leave the city stuffed, not merely
+  unfamished.
 - **Loot with `get all from corpse` — WITH the word FROM, immediately
   after every kill** (before rest/heal — janitors take corpses).
   `get all corpse` (no FROM) picks up the whole corpse as an item
