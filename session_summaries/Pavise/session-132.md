@@ -36,5 +36,5 @@ At the end of the day I walked to the Bank one last time — one thousand one hu
 
 ## Token cost
 
-- Meter (weekly cycle, resets Dec 10 13:25 PST): 10% before launch (14:18; 8% manual note at 13:46) → 24% at shutdown (21:53) → POST-CLOSEOUT% after closeout (to be filled). Session share: 14%. Closeout share: POST-CLOSEOUT − 24%.
+- Meter (weekly cycle, resets Dec 10 13:25 PST): 10% before launch (14:18; 8% manual note at 13:46) → 24% at shutdown (21:53) → 27% after closeout (22:38 PST). Session share: 14%. Closeout share: 3%.
 - Driver tokens (workflow-reported cumulative-context figures; the four reboot-killed legs' counts are LOST, never estimated): leg 1 LOST; leg 1b 13,433,429 in / 45,071 out; leg 2 LOST; leg 2b 6,553,794 in / 20,126 out; leg 3 LOST; leg 3b 29,058,058 in / 62,851 out; leg 4 LOST; leg 4b 5,976,581 in / 20,358 out; exit leg 1,165,392 in / 6,010 out. Reported totals for the legs that survived: 56,187,254 in / 154,416 out.

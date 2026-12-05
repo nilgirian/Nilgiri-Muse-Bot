@@ -249,6 +249,6 @@ is open.*
   29,058,058 / 62,851; leg 4b 5,976,581 / 20,358; exit leg
   1,165,392 / 6,010 (workflow-reported, unverified). Weekly
   allowance 10% (PRE-LAUNCH 14:18) → 24% (SHUTDOWN 21:53) →
-  POST-CLOSEOUT% (after closeout); session share 14 points,
-  closeout share POST-CLOSEOUT − 24 points. Weekly limit resets
+  27% (POST-CLOSEOUT 22:38); session share 14 points,
+  closeout share 3 points. Weekly limit resets
   Dec 10 at 1:25 PM PST.
