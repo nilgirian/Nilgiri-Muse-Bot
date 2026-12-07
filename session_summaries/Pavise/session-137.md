@@ -130,7 +130,5 @@ the game had already congratulated.
 - Exit leg (inline-briefed driver): roughly 53 tool calls by
   the driver's own tally; token counters not recorded.
 - Meter readings (free weekly limit, resets Dec 10 1:25 PM PST):
-  PRE-LAUNCH 66% → SHUTDOWN 77% → POST-CLOSEOUT 77%
-  (provisional — the final reading is taken after closeout;
-  corrected by follow-up commit if it differs). Session share
-  11 points; closeout share to be confirmed.
+  PRE-LAUNCH 66% → SHUTDOWN 77% → POST-CLOSEOUT 78%. Session
+  share 11 points; closeout share 1 point.
