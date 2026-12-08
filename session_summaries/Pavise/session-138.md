@@ -193,6 +193,6 @@ itself up after me.
 - Exit leg (inline-briefed driver): token counters not
   recorded, tool-call count not recorded.
 - Meter readings (free weekly limit, resets Dec 10 1:25 PM PST):
-  PRE-LAUNCH 80% → SHUTDOWN 88% → POST-CLOSEOUT pending (read
-  after closeout; this line will be corrected). Session share
-  8 points; closeout share pending.
+  PRE-LAUNCH 80% → SHUTDOWN 88% → POST-CLOSEOUT 88%. Session
+  share 8 points; closeout share 0 points (the closeout work
+  cost less than a point of the weekly limit).
