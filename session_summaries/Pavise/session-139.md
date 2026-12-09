@@ -115,6 +115,5 @@ my heels, and the world let me go.
 - Exit leg (workflow driver): 1,946,526 input / 10,654 output tokens,
   35 tool calls.
 - Meter readings (free weekly limit, resets Dec 10 1:25 PM PST):
-  PRE-LAUNCH 91% → SHUTDOWN 97% → POST-CLOSEOUT 97%. Session share
-  6 points; closeout share 0 points (the closeout work cost less
-  than a point of the weekly limit).
+  PRE-LAUNCH 91% → SHUTDOWN 97% → POST-CLOSEOUT 98%. Session share
+  6 points; closeout share 1 point.
