@@ -1,10 +1,12 @@
-# Entrance Archway and the Mysterious Caverns — full map (CLOSED)
+# Entrance Archway and the Mysterious Caverns — map
 
 Mapped session 138 (2026-12-08), by Pavise, on Fred's approved
 probe (2026-12-07). Zone: "The Mysterious Caverns created by
 Rivin... recommended for players level L1 to L30" (per `where`
-at the Crux). **Verdict: four dead-end cave mazes — no mobs, no
-loot, no onward exit, no connection to Mount Kofu.** The one
+at the Crux). **Verdict so far: four cave mazes swept, no mobs and no loot
+found, no onward exit found, no connection to Mount Kofu —
+but a handful of exits remain untested (see listings), so
+"dead end" is not yet proven, green especially.** The one
 unexplored feature is the hole in the floor of the lower stone
 room below the Crux, left unentered on Fred's standing order.
 Source notes: `leveling-guide/notes-49-day-forty.md`.
@@ -97,18 +99,18 @@ but never walked):
   costs extra move. A green glow substance in the stone is NOT
   takeable (`look green` fails). **Asymmetric/overlapping
   links** (see green section) — record tested links, never
-  assume symmetry. CLOSED: no mobs, no loot, no onward exit.
+  assume symmetry. Swept: no mobs, no loot, no onward exit found.
 - **East — eastern tunnel → red cave maze.** A clean 4x5 grid
   (20 rooms) around two adjacent "center of the red cave"
-  rooms. CLOSED: no mobs, no loot, no onward exit.
+  rooms. Swept: no mobs, no loot, no onward exit found.
 - **West — western tunnel (door, open) → golden cave maze.**
   "Walls here glint with gold... flecks of gold stone mixed in
   with the near black rock." No wall torches, lamp-lit only.
-  9 rooms in a ring. CLOSED: no mobs, no loot, no onward exit.
+  9 rooms in a ring. Swept: no mobs, no loot, no onward exit found.
 - **South — southern tunnel → blue cave maze.** "Rock gradually
   changes color from the dull gray... to a strange blue color."
   22 rooms; smooth translucent blue stone, close walls, 20-ft
-  ceiling. CLOSED: no mobs, no loot, no onward exit.
+  ceiling. Swept: no mobs, no loot, no onward exit found.
 
 ## Green cave (north) — ASCII sketch (tested links; NOT a simple grid)
 
