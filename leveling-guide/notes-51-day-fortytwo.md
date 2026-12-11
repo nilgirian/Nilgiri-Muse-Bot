@@ -11,7 +11,8 @@ Exit began AT 17:45, farewell from the Reception, rent + klick
 3,419 → 3,496 gc (+77 net; 78 corpse sales at 1 gc). Roundhouse
 35/80, no practices. Level 8 (~23,800) now ~4,321 away — at
 this session's ~886 XP/hour grove pace, roughly five more
-4-hour sessions.
+hours of grinding — about one and a quarter 4-hour sessions,
+so Level 8 could cross in session 142, or late in a longer 141.
 
 ## Fumbles drop your wielded weapon
 
