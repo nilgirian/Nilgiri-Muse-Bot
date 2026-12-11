@@ -4,9 +4,14 @@ Mapped session 138 (2026-12-08), by Pavise, on Fred's approved
 probe (2026-12-07). Zone: "The Mysterious Caverns created by
 Rivin... recommended for players level L1 to L30" (per `where`
 at the Crux). **Verdict so far: four cave mazes swept, no mobs and no loot
-found, no onward exit found, no connection to Mount Kofu —
-but a handful of exits remain untested (see listings), so
-"dead end" is not yet proven, green especially.** The one
+found, no onward exit found, no connection to Mount Kofu.
+Session 141 (2026-12-11) exit check: blue's untested south
+opens a 23rd blue room (dead end); golden's "(wall)" south is
+an openable wall-door to the known western tunnel; green's
+untested exits were walked but duplicate exit signatures mean
+some destinations cannot be identity-resolved (see session 141
+section at the end), so "dead end" is strongly supported but
+still not formally proven for green/red.** The one
 unexplored feature is the hole in the floor of the lower stone
 room below the Crux, left unentered on Fred's standing order.
 Source notes: `leveling-guide/notes-49-day-forty.md`.
@@ -316,17 +321,16 @@ Golden room/exit listing:
 - **Au4** `(-3,2)NS` The golden cave: N->(-3,3)ES; S->(-3,1)NS
 - **Au5** `(-1,2)NS` The golden cave: N->(-1,3)SW; S->(-1,1)NW
 - **Au6** `(-3,1)NS` The golden cave: N->(-3,2)NS; S->(-3,0)EN
-- **Au7** `(-2,1)ES` The golden cave: E->(-1,1)NW; S UNTESTED
+- **Au7** `(-2,1)ES` The golden cave: E->(-1,1)NW; S->western tunnel via openable wall-door (session 141: "The wall seems to be closed."; `open wall` -> "You open the wall."; south to The western tunnel, exits N/E/W; closed after)
 - **Au8** `(-1,1)NW` The golden cave: N->(-1,2)NS; W->(-2,1)ES
 - **Au9** `(-3,0)EN` The golden cave: E->(-2,0)EW; N->(-3,1)NS
 
 ## Blue cave (south) — ASCII sketch (not to scale; verified grid)
 
-22 rooms. Entry `(0,-2)NSW` from the southern tunnel (north
-edge, east end). The only untested exit in the maze is south
-from `(-4,-3)NSW`, toward the empty grid cell `(-4,-4)` —
-either a 23rd room or an asymmetric link elsewhere; the log
-does not say.
+23 rooms (session 141 found the 23rd). Entry `(0,-2)NSW` from
+the southern tunnel (north edge, east end). South from
+`(-4,-3)NSW` (B7) opens B23, a dead-end blue room listing
+only its north exit back. No untested exits remain in blue.
 
 ```
                  north
@@ -356,7 +360,8 @@ Blue room/exit listing:
 - **B4** `(-1,-2)ESW` The blue cave: E->(0,-2)NSW; S->(-1,-3)NS; W->(-2,-2)ES
 - **B5** `(0,-2)NSW` The blue cave: N->(0,-1)NS; S->(0,-3)NS; W->(-1,-2)ESW
 - **B6** `(-5,-3)ES` The blue cave: E->(-4,-3)NSW; S->(-5,-4)NS
-- **B7** `(-4,-3)NSW` The blue cave: N->(-4,-2)ES; S UNTESTED; W->(-5,-3)ES
+- **B7** `(-4,-3)NSW` The blue cave: N->(-4,-2)ES; S->B23 (session 141); W->(-5,-3)ES
+- **B23** `(-4,-4)N` The blue cave: N->B7 (session 141; 23rd room, dead end)
 - **B8** `(-3,-3)ENS` The blue cave: E->(-2,-3)NSW; N->(-3,-2)SW; S->(-3,-4)NS
 - **B9** `(-2,-3)NSW` The blue cave: N->(-2,-2)ES; S->(-2,-4)NS; W->(-3,-3)ENS
 - **B10** `(-1,-3)NS` The blue cave: N->(-1,-2)ESW; S->(-1,-4)NS
@@ -380,3 +385,32 @@ Down from the Crux is a lower stone room (entered log
 be a way down, but there does not appear to be any way back
 up." Exits: Up to the Crux, Down (the hole) UNTESTED. The hole
 stays unentered unless Fred orders otherwise.
+
+## Session 141 exit check (2026-12-11)
+
+Timeboxed check ordered by Fred; floor hole left unentered.
+No mobs or loot found anywhere in the caves.
+
+- **Blue:** B7 `(-4,-3)NSW` south -> "The blue cave", exits
+  North only — a 23rd room (B23), dead end. Blue complete.
+- **Golden:** Au7 `(-2,1)ES` south "(wall)": "The wall seems
+  to be closed."; `open wall` -> "You open the wall."; south
+  -> "The western tunnel" (exits North/East/West, the known
+  second western-tunnel room; north is the wall-door back).
+  Wall closed after. Golden complete — a second entrance
+  route, not an onward exit.
+- **Red (incidental):** R10 `(3,0)ENSW` "The center of the
+  red cave" east -> "The center of the red cave" ENSW, east
+  again -> NSW, returned west. Other red untested directions
+  (R7 S, R8 W, R15 W, R19 E) not identity-resolved this trip.
+- **Green:** all 11 listed untested exits were walked in
+  some instance, plus the (8,5)ENS north exit from both
+  approaches — destinations recorded in the session 141
+  handback (notes-52). Duplicate signatures are proven:
+  ENS north approached from (8,6)SW and from (8,6)ES lands
+  differently, and one ENS room's south chain ends in a
+  North-only dead end unlike the other's. Because signature
+  does not prove identity in green, G38 `(8,4)ESW` east and
+  G41 `(9,2)ENW` east/west cannot be claimed resolved, and
+  one eastward chain from G44 `(6,2)ENS` reached an ENSW
+  room matching no listing. No onward exit, mob, or loot.
