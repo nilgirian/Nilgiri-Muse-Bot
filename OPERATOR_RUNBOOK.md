@@ -13,6 +13,16 @@ runbook but keep all changes local — never attempt to push to Fred's
 repo. (GitHub enforces this anyway: `nilgirian` is the sole
 collaborator.) Fork the repo if you want to publish your own version.
 
+**SOP changes go through a PR (Fred, 2026-12-12):** this repository is
+the source of truth for runs. Any new or changed Standard Operating
+Procedure for SinMuseBot — the SOP-bearing files are
+`DRIVER_BRIEF_TEMPLATE.md`, `LESSONS_LEARNED.md`, and this runbook —
+lands via a branch and pull request for Fred's review and merge, never
+by direct push to main and never only in a local working copy. Session
+outputs (tales, guide notes, maps) still push directly at closeout
+unless Fred says otherwise. First PR under this rule: #2 (conversation
+rule + use-your-skills/kick-stun rule, merged 2026-12-12).
+
 ## Before the session
 
 1. **Get the three things every session needs:** character name, that
