@@ -47,8 +47,10 @@ farewell before rent, EXITED + RUNTIME CLEANED verified.
   chamber. Final leg could not sell corpses at all.
 - **Meatpacker refuses unclean corpses**: always
   `get all from corpse` (even when empty) before
-  `get corpse`, every kill. 12 refusals before the rule
-  was adopted; every batch sold cleanly after.
+  `get corpse`, every kill. 21 refusals across the day
+  (full-log count), recurring in clusters at Level 9 —
+  the rule lapses under grind pressure, so it has to be
+  restated every leg, not learned once.
 - Kick in rotation throughout: 357 kick commands in log.
   Roundhouse still has no verb; never attempted.
 - Damage-ledger XP confirmed again: leaving the room with
