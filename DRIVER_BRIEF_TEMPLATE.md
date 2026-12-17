@@ -272,6 +272,9 @@ new level may make them killable.
 
 - **Greeting:** as your FIRST speech after entering the game — before
   any hunting, mapping, or shopping — gossip the session greeting below.
+  ONCE PER RUN ONLY (Fred, 2026-12-17): announce yourself at the start
+  of the run, never again after a reboot or relay relaunch mid-run —
+  a recovered leg resumes silently. (The farewell at exit still stands.)
 - **Farewell:** at retirement, gossip the session farewell below as the
   LAST speech BEFORE `rent`, from the Reception — never from inside the
   private rent room. Session 137 proved the rent chamber silences
