@@ -601,7 +601,25 @@ looks like, what to do with leftover time.]
 - **Loot with `get all from corpse` — WITH the word FROM, immediately
   after every kill** (before rest/heal — janitors take corpses).
   `get all corpse` (no FROM) picks up the whole corpse as an item
-  instead of looting it (session 22). Never pick up or drop corpses.
+  instead of looting it (session 22).
+- **CORPSE-CLEAN SALE LOOP + CARRY BUDGET (sessions 144–145,
+  log-verified):** for characters selling corpses at the
+  Slaughter House, the meatpacker refuses any corpse still
+  containing an item ("That corpse must be clean before I'll take
+  it" — 21 refusals session 144, 9 session 145). Root cause:
+  `get all from corpse` targets a CARRIED corpse before the fresh
+  ground corpse, so batched fresh corpses go uncleaned — cleaning
+  while carrying cleans the wrong corpse. The loop: (1) at session
+  start, stash plants/spares in the rent chamber and keep 3
+  inventory slots free (session 145: 0 carry-full lines vs 64 in
+  144, 240 corpses sold); (2) every kill, `get all from corpse`
+  before `get corpse`, batches of at most 3, sell promptly —
+  carried corpses rot; (3) at the Slaughter House, check for a
+  janitor inside first (one swept a dropped corpse, session 145),
+  then drop ALL carried corpses and per corpse run
+  `get all from corpse` / `get corpse` / `sell corpse`. No queued
+  move batches in rabbit country (session 145 ambush: auto-attack
+  killed the rabbit before flee could fire).
 - **If something dies in front of you, it is fair game** (Fred,
   2026-10-03): a mob killed by someone else (a deputy, another player,
   another mob) is lootable — `get all from corpse` on it just the same.
