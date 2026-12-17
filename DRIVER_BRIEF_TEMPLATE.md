@@ -24,7 +24,12 @@ when the budget ends.
   (this blocks until the relay reads it, which is immediate).
 - Prompt discipline (Fred, 2026-09-30): at session start, run
   `environment displ_hits on`, `environment displ_move on`,
-  `environment displ_mana on`, `environment exits_long on`. The prompt
+  `environment displ_mana on`, `environment exits_long on`.
+  NO TELLS (Fred, 2026-12-16): also run `environment notell on`
+  at session start and verify it took (`environment` lists all
+  settings) — random players must not question the bot by tell;
+  anyone who wants to talk to the character does it over gossip
+  (controllers included, unless Fred says otherwise). The prompt
   then reads like `45h 88v>` — HP and move on EVERY command — and `look`
   shows the room exits automatically, saving an `exits` command each
   time. Read HP from the prompt before every `consider` and throughout
