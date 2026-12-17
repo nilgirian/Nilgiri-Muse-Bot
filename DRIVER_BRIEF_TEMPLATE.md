@@ -25,11 +25,11 @@ when the budget ends.
 - Prompt discipline (Fred, 2026-09-30): at session start, run
   `environment displ_hits on`, `environment displ_move on`,
   `environment displ_mana on`, `environment exits_long on`.
-  NO TELLS (Fred, 2026-12-16): also turn notell ON at session
-  start by typing `notell` and verify it took (`environment`
-  lists all settings; if `notell` is a toggle, make sure it
-  ends ON, not toggled off) — random players must not question
-  the bot by tell;
+  NO TELLS (Fred, 2026-12-16): also run `environment notell on`
+  at session start and verify it took (`environment` lists all
+  settings; NOTELL [On] — proven session 145, and unlike a bare
+  `notell` toggle it cannot switch the flag back off) — random
+  players must not question the bot by tell;
   anyone who wants to talk to the character does it over gossip
   (controllers included, unless Fred says otherwise). The prompt
   then reads like `45h 88v>` — HP and move on EVERY command — and `look`
