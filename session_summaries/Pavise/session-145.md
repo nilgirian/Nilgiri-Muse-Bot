@@ -95,7 +95,7 @@ experience, still deathless, still climbing.
 ## Token cost
 
 - Meter (free weekly limit, resets Dec 17 1:30 PM PST):
-  PRE-LAUNCH 39% -> SHUTDOWN 47% -> POST-CLOSEOUT TBD%
-  (session share 8, closeout share TBD).
+  PRE-LAUNCH 39% -> SHUTDOWN 47% -> POST-CLOSEOUT 47%
+  (session share 8, closeout share 0).
 - Driver tokens: not reported by leg drivers; counters for
   reboot-killed legs LOST, not estimated.
