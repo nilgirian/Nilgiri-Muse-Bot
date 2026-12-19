@@ -485,6 +485,20 @@ last-minute coin deposit before rent), apply it to the quoted total and
 reconcile: final = last Amount ± post-check transactions. A stale
 intermediate reading quoted as the total is a ledger error.
 
+**Script-generated numbers line (Fred, 2026-12-18):** before the
+final closeout report, run `python3 run/closeout_check.py
+session_summaries/<Character>/session-NN.md
+leveling-guide/notes-MM-....md`. It parses the tale's stat block,
+verifies XP delta arithmetic, species counts summing to total kills,
+and tale/guide agreement on XP, bank, and kills, then prints one
+canonical numbers line. Copy that line into the chat report verbatim
+— closeout numbers are never hand-typed (session 146's chat report
+said bank 4,165 gc; log-verified 4,365; the script fails that exact
+variant). If it exits non-zero, fix the texts until it passes; do
+not report around a failure. Same standing as the XP chart step
+(`python3 run/xp_chart.py`, Fred 2026-12-16): script output, never
+hand-computed.
+
 **Wiki verification (2026-12-04):** the newbie-strategy wiki page's
 plain HTML view renders only PART of the page — never conclude an
 entry is missing (or present) from it. Verify wiki edits against the
