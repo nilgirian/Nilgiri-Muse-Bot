@@ -82,8 +82,8 @@ five thousand four hundred and twelve from Level 10.
 ## Token cost
 
 - Meter (free weekly limit, resets Dec 24 1:30 PM PST):
-  PRE-LAUNCH 8% -> SHUTDOWN 13% -> POST-CLOSEOUT PENDING
-  (session share 5).
+  PRE-LAUNCH 8% -> SHUTDOWN 13% -> POST-CLOSEOUT 13%
+  (session share 5, closeout share 0).
 - Driver tokens: leg 2 workflow 6,219,504 in / 18,267 out,
   65 tool calls; leg 3b workflow 17,470,941 in / 25,887
   out, 129 tool calls; reboot-killed segments (legs 1, 3,
