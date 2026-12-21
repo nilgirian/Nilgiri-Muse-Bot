@@ -1,4 +1,4 @@
-# Tokugawa Island — Mount Kofu and the beach (PARTIAL — the city is NOT mapped)
+# Tokugawa Island — Mount Kofu, the beach, and Tokugawa city (city REACHED session 149)
 
 Mapped session 124 legs 2–2b (2026-11-29), by Testudo. Zones: "Mount
 Kofu and Wilderness created by Mobius. This area is recommended for
@@ -415,3 +415,55 @@ at this level (see The Gauntlet, below).
   The gold note in Gauntlet #2 and the gate key are both still out
   there. Testudo wakes ENCAMPED in the blue cave: climb out (open
   rock, up) and re-enter via the beach/cliff path.
+
+
+## Session 149 — CITY REACHED via the plateau (2026-12-20, Pavise L10)
+
+- **The way through is the foul-maze steps UP, not fighting the
+  Gauntlet east.** Split -> `open boulder` -> North tunnel x4 ->
+  Bend -> Foul tunnel (trash) -> foul maze / The Stench /
+  Gauntlet rooms (cilpesi packs; flee first round if >1
+  engages, NO kick in cave — kick stuns the kicker) -> steps
+  room **Up** -> **The plateau** -> **The leader's pissing
+  ground** (cilpesi leader: higher level, elk antlers, rusty
+  katana — do NOT fight) -> `open rock` east -> **Mouth of a
+  secret tunnel** (carving warns of tricks/traps) -> down ->
+  **The other side of Mount Kofu** -> Grassy plain x3 ->
+  **start of Honorable Way** -> Honorable Way -> **Tokugawa
+  Commons**. Sapphire armor made most cilpesi hits tickle/
+  miss, but packs still drove Pavise to 29 HP; 6 cilpesi
+  killed leg 1 (68-119 XP each), 15 session-wide.
+- **City (partial):** Tokugawa Commons ring + most central
+  part (well — drinkable, bulletin board); Common Rooms
+  (housekeeper rents rooms, cash up front — the receptionist
+  equivalent; rent REFUSES valuables: 4 shiny gold coins
+  blocked rent even bagged), Noh Theather (W of Common
+  Rooms room, S to Sake House; encamp-suitable), Sake House
+  (tea/water jug 1 gc), Sushi Stand (shrimp 1, rice/sushi
+  2 gc), Supply Store (paper lantern 1, tanto 16, katana
+  196), Hut of Spirits (potions 450-702 gc), Tax Office
+  (trapdoor down to Dusty room), Bushi Guard House, Noh
+  Theather, Crematorium, Round-Eye Tourist Information
+  Center, Daimyo Manor (foyer/reception/living, daimyo +
+  falcon), castle gate locked (gate guard), Spirit Road
+  north to Cliff face before the jungle, Shrine of Tadaki
+  pagoda south (sohei guards), rice paddy/farm house/beach
+  east (sand piper, cute geoduck, ox). No bank found in
+  Tokugawa; corpse sales credit the Midgaard account.
+- **DEADLY INSECT WARNING:** Top of the trees over the
+  jungle (north via Spirit Road/Cliff face) — a deadly
+  insect stung Pavise to death in ONE hit from 137 HP
+  (session 149, career first death, -9,218 XP, sapphire
+  gear lost on corpse). Do not enter the treetops.
+- **Dootif corpse recovery (Midgaard):** basement of Mage's
+  Guild tower, down from Entrance. `list` shows if corpse
+  can be located + cost; `buy` retrieves. Sign: aerial
+  servant gets corpses still on the ground only, nominal
+  fee, no charge for empty, not responsible for looted/
+  missing items, private room 5h min after payment. Three
+  attempts session 149 all: "You have no corpse to
+  retrieve." (treetops corpse not on ground, or rotted).
+- Pavise sleeps encamped in **Noh Theather** (rent refused
+  over coins) for session 150, 2026-12-21 13:00 PST.
+  Tomorrow: food/water first, deposit/spend coins before
+  any rent attempt.
