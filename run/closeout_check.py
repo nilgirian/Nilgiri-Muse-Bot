@@ -19,7 +19,7 @@ tale = open(sys.argv[1]).read()
 guide = open(sys.argv[2]).read()
 stat = tale.split("## Stat block", 1)[1]
 
-xp = grab(r"XP: ([\d,]+) -> \*\*([\d,]+)\*\* \(\+([\d,]+)", stat, "XP")
+xp = grab(r"XP: ([\d,]+) -> \*\*([\d,]+)\*\* \(([-+][\d,]+)", stat, "XP")
 xp0, xp1, dxp = map(num, xp.groups())
 bank = grab(r"Bank: (#[\dA-F-]+) ([\d,]+) -> \*\*([\d,]+) gc\*\*", stat, "bank")
 acct, b0, b1 = bank.group(1), num(bank.group(2)), num(bank.group(3))
@@ -38,7 +38,7 @@ l10 = num(grab(r"L10 at ([\d,]+)", stat, "L10 threshold").group(1))
 checks = [
     ("XP delta", xp1 - xp0 == dxp, f"{xp1:,}-{xp0:,}={xp1-xp0:,} vs +{dxp:,}"),
     ("species sum = kills", species_sum == kills, f"{species_sum} vs {kills}"),
-    ("guide XP agrees", f"{xp0:,} -> **{xp1:,}** (+{dxp:,}" in guide.replace("\n", " "), ""),
+    ("guide XP agrees", f"{xp0:,} -> **{xp1:,}** ({dxp:+,}" in guide.replace("\n", " "), ""),
     ("guide bank agrees", f"{acct} {b0:,} -> **{b1:,} gc**" in guide.replace("\n", " "), ""),
     ("guide kills agrees", f"{kills} Pavise" in guide.replace("\n", " "), ""),
 ]
@@ -46,7 +46,7 @@ bad = [c for c in checks if not c[1]]
 for name, ok, detail in checks:
     print(f"{'OK ' if ok else 'FAIL'} {name} {detail}")
 if bad: sys.exit(1)
-print(f"\nCANONICAL: XP {xp0:,} -> {xp1:,} (+{dxp:,}), {kills} kills, "
+print(f"\nCANONICAL: XP {xp0:,} -> {xp1:,} ({dxp:+,}), {kills} kills, "
       f"{deaths} deaths, bank {acct} {b0:,} -> {b1:,} gc (+{b1-b0:,}), "
       f"{sold} corpses sold, {kick.group(1)} kicks ({kick.group(2)} landed), "
       f"{l10-xp1:,} XP to Level 10")
