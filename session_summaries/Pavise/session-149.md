@@ -107,8 +107,8 @@ armor and my deathless record, and I would pay it again.
 ## Token cost
 
 - Meter (free weekly limit, resets Dec 24 1:30 PM PST):
-  PRE-LAUNCH 23% -> SHUTDOWN 29% -> POST-CLOSEOUT TBD
-  (session share 6).
+  PRE-LAUNCH 23% -> SHUTDOWN 29% -> POST-CLOSEOUT 30%
+  (session share 6, closeout share 1).
 - Driver tokens: workflow legs, counters LOST to the four
   VM reboots except final exit leg (34 tool calls), not
   estimated.
