@@ -467,3 +467,66 @@ at this level (see The Gauntlet, below).
   over coins) for session 150, 2026-12-21 13:00 PST.
   Tomorrow: food/water first, deposit/spend coins before
   any rent attempt.
+
+## Session 150 — castle/statue interiors mapped; mosquito death (2026-12-21, Pavise L10)
+
+- **Castle interior is reachable without the gate:** Tax
+  Office trapdoor down -> Dusty room -> narrow tunnel
+  N/E/N/N/W/W/W -> board up -> Treasure room -> Throne mat
+  -> Center court -> Entrance to the court -> Eastern
+  hallway -> Courtyard -> Western hallway. Mapped: Western/
+  Eastern hallway, Courtyard, Center court, Entrance to
+  the court, Throne mat, Treasure room, Majestic bedroom,
+  Noble's lounge, Samurai training area, Guard's quarters.
+  **Western hallway south papers:** `open paper south`
+  (directional syntax; `2.paper` fails, plain `open paper`
+  = north Samurai door) -> Weapons room (grinding stone,
+  weaponsrack, weaponskeep; exits N paper, E paper) ->
+  An empty room (E/W paper) -> Visitor's reception room
+  (shoe rack, hunch-backed servant / Hanurmaskiabi the mad
+  servant; W paper, S gate). **Castle gate locked from
+  BOTH sides** ("The gate is locked."); gate hut not
+  enterable ("You cannot enter the hut.").
+- **Shrine of Tadaki statue:** pagoda/statue base ring +
+  second/top levels; Inside the statue via belt door —
+  the WEST door is the belt door to west Second level,
+  waist high (E belt / S South second level / D Southwest
+  statue base); `open belt` from outside west side works,
+  inside `open door` targets only the east door. Prayer
+  floor S from Behind the statue (large mat, shujenka head
+  priest-monk + 3 meditating monks, exit N only). Home of
+  the fallen honored W from Southwest statue base (marble
+  slabs, decayed flowers, 2 sohei guards — higher level,
+  do not fight; exit E only; dark at night).
+- **BEASTLY MOSQUITO — DO NOT ENTER the man-made tunnel
+  under the statue.** East/south bend room: mosquito
+  slashed 137 -> 67 -> mortally wounded in 2 rounds,
+  autoflee PANIC-failed, death -8,605 XP (session 150).
+  Tunnel south exit stays unmapped on Fred's order. This
+  is the second one/two-shot killer found in Tokugawa
+  (deadly insect, treetops, session 149).
+- **Dootif WORKS for ground corpses:** `list` quoted
+  "a slashed up corpse of Pavise in 'A man-made tunnel
+  under the statue' cost: 50gc"; `buy` debited 50gc,
+  "Your corpse has been dropped off in your rent room."
+  Gear therefore sits in the Midgaard rent room (not
+  visitable mid-session) — Pavise re-bought breast plate
+  140 + bronze shield 80 + tan cap/pants 25+25 at the
+  Armory and collected auction-won studded leather
+  helmet/sleeves. Homecoming potions + diamond rings are
+  on the rent-room corpse.
+- **Refusals/locks verified:** Dirt path through the
+  bamboo S from Small path: "You reconsider, and decide
+  not to go that way." (repeated; do not force). Beach
+  west boulder locked ("The boulder is locked."). Beach
+  S = Shallow ocean, swim refused. Crossroad sign: N
+  Shogun's Palace, S Shrine of Tadaki, E Tokugawa Commons,
+  W Mount Kofu; Up in the sky untested (falling risk).
+  Commons ring interiors, rice paddy/farm house/beach
+  east, Shortcut + Castle gate approach mapped. Bushi
+  Guard House exit E only. Crematorium buys corpses 1gc,
+  credited to Midgaard account #0000-12DF.
+- Pavise encamped **Noh Theather** again 16:45 PST
+  (rent still blocked by carried gold coin(s); never drop
+  gold). XP 61,162 at close — Level 10 retained below
+  the 68,050 threshold after the mosquito death.
