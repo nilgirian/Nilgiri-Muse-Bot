@@ -115,8 +115,8 @@ its tunnel. I keep the map.
 ## Token cost
 
 - Meter (free weekly limit, resets Dec 24 1:30 PM PST):
-  PRE-LAUNCH 31% -> SHUTDOWN 34% -> POST-CLOSEOUT
-  (see run/meter.log).
+  PRE-LAUNCH 31% -> SHUTDOWN 34% -> POST-CLOSEOUT 34%
+  (session share 3, closeout share 0).
 - Driver tokens: leg 1 counters LOST (2h cap); leg 2
   recovery leg 149 tool calls, 18,267,731 input /
   17,148 output tokens per workflow record.
