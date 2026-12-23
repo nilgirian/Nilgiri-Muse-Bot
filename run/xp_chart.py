@@ -22,9 +22,9 @@ L10 = 68050
 XP_RE = re.compile(r"XP:?\**\s*([\d,]+)\s*(?:→|->)\s*\**([\d,]+)")
 
 
-def load():
+def load(char):
     rows = []
-    for path in sorted(glob.glob("session_summaries/Pavise/session-*.md")):
+    for path in sorted(glob.glob(f"session_summaries/{char}/session-*.md")):
         m = re.search(r"session-(\d+)\.md$", path)
         if not m:
             continue
@@ -40,8 +40,10 @@ def load():
 
 
 def main():
-    out = sys.argv[1] if len(sys.argv) > 1 else "run/pavise-xp-ledger.png"
-    rows = load()
+    char = sys.argv[2] if len(sys.argv) > 2 else "Pavise"
+    out = sys.argv[1] if len(sys.argv) > 1 else f"run/{char.lower()}-xp-ledger.png"
+    rows = load(char)
+    if not rows: sys.exit(f"no tales found for {char}")
     sessions = [r[0] for r in rows]
     gains = [r[3] for r in rows]
     ends = [r[2] for r in rows]
@@ -69,7 +71,7 @@ def main():
     ax2.set_ylabel("Cumulative XP")
     ax2.set_ylim(0, L10 * 1.12)
 
-    ax1.set_title("Pavise XP ledger — gains by session, road to Level 10")
+    ax1.set_title(f"{char} XP ledger — gains by session, road to Level 10")
     fig.tight_layout()
     fig.savefig(out, dpi=150)
 

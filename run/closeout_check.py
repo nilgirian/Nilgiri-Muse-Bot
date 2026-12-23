@@ -7,7 +7,7 @@ with the guide notes, and prints the canonical numbers line for the
 chat report -- so report numbers are copied from script output,
 never hand-typed. Exit 1 on any mismatch.
 """
-import re, sys
+import os, re, sys
 
 def num(s): return int(s.replace(",", ""))
 def grab(pat, text, label):
@@ -15,6 +15,7 @@ def grab(pat, text, label):
     if not m: sys.exit(f"MISSING: {label}")
     return m
 
+char = os.path.basename(os.path.dirname(os.path.abspath(sys.argv[1])))
 tale = open(sys.argv[1]).read()
 guide = open(sys.argv[2]).read()
 stat = tale.split("## Stat block", 1)[1]
@@ -40,13 +41,13 @@ checks = [
     ("species sum = kills", species_sum == kills, f"{species_sum} vs {kills}"),
     ("guide XP agrees", f"{xp0:,} -> **{xp1:,}** ({dxp:+,}" in guide.replace("\n", " "), ""),
     ("guide bank agrees", f"{acct} {b0:,} -> **{b1:,} gc**" in guide.replace("\n", " "), ""),
-    ("guide kills agrees", f"{kills} Pavise" in guide.replace("\n", " "), ""),
+    ("guide kills agrees", f"{kills} {char}" in guide.replace("\n", " "), ""),
 ]
 bad = [c for c in checks if not c[1]]
 for name, ok, detail in checks:
     print(f"{'OK ' if ok else 'FAIL'} {name} {detail}")
 if bad: sys.exit(1)
 print(f"\nCANONICAL: XP {xp0:,} -> {xp1:,} ({dxp:+,}), {kills} kills, "
-      f"{deaths} deaths, bank {acct} {b0:,} -> {b1:,} gc (+{b1-b0:,}), "
+      f"{deaths} deaths, bank {acct} {b0:,} -> {b1:,} gc ({b1-b0:+,}), "
       f"{sold} corpses sold, {kick.group(1)} kicks ({kick.group(2)} landed), "
       f"{l10-xp1:,} XP to Level 10")
