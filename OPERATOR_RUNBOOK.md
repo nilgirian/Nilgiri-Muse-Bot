@@ -99,6 +99,15 @@ Rendered briefs run ~32K chars — longer for the driver to read;
 that tradeoff was Fred's call. Continuation legs stay hand-written
 deltas against leg 1, as before.
 
+**Preflight drift check (Fred, 2026-12-22):** before every launch,
+run `python3 run/preflight.py`. It compares local SOP-bearing
+files and closeout scripts (DRIVER_BRIEF_TEMPLATE.md,
+LESSONS_LEARNED.md, OPERATOR_RUNBOOK.md, run/closeout_check.py,
+run/xp_chart.py) against repo main and reports drift. Non-zero
+exit = sync from main before launching; never launch from stale
+SOPs/scripts (stale closeout_check before session 150, xp_chart
+fix PR #12).
+
 After launching, run the mechanical checks as ONE command:
 
 ```bash
