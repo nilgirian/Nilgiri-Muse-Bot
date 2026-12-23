@@ -530,3 +530,35 @@ at this level (see The Gauntlet, below).
   (rent still blocked by carried gold coin(s); never drop
   gold). XP 61,162 at close — Level 10 retained below
   the 68,050 threshold after the mosquito death.
+
+## Session 151 — banker found, rent unblocked (2026-12-22, Pavise L10)
+
+- **The Tax Office tax collector IS Tokugawa's banker**
+  (supersedes "No bank found in Tokugawa" in sessions
+  149-150 above). In the Tax Office (S to Tokugawa
+  Commons, Down trapdoor to castle tunnel): `balance`
+  prints account #0000-12DF with full history;
+  `deposit gold` deposits carried coins one command per
+  money item ("You deposit a shiny gold coin for
+  precisely 1 gold coin."). NPC description: "He's the
+  one with all the money."
+- **Common Rooms rent works once valuables are
+  deposited:** "The housekeeper helps you into your
+  private chamber." (no cost/terms line shown). Route:
+  Tax Office S -> Tokugawa Commons, W -> Commons room
+  (N Common Rooms, W Noh Theather), N -> Common Rooms.
+  Default park is now rent, not encamp.
+- **Guild probes inconclusive:** shujenka (Prayer floor)
+  and samurai training master (Samurai training area,
+  N paper door off Western hallway; Weapons room S paper)
+  both answered `learn` with "You are not participating
+  in an apprenticeship." No teach offer tested; both
+  higher level, do not fight. Sohei guards, mosquito
+  tunnel, treetops, cilpesi leader bans unchanged.
+- Hunting: beach sand piper / cute geoduck, rice paddy /
+  steppes / sparse forest stepping wolf, cricket, ground
+  hog, swallows, giant spider — Crematorium buys cleaned
+  corpses 1gc, credited to account #0000-12DF.
+- Pavise sleeps in a **rented private chamber at Common
+  Rooms**, Tokugawa, from 23:53 PST 2026-12-22. XP
+  65,929, bank 4,074 gc.
