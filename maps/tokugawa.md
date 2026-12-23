@@ -327,10 +327,87 @@ at this level (see The Gauntlet, below).
                               (storage N, privy E; encamp site, s124 + s128 leg 2)
 ```
 
+## ASCII sketches — city, castle, shrine (sessions 149-151, schematic, not to scale)
+
+Route in (plateau bypass, session 149):
+
+```
+Split -`open boulder`-> North tunnel x4 -> Bend -> Foul tunnel
+  -> foul maze / The Stench -> steps room -Up-> The plateau
+  -> leader's pissing ground (cilpesi leader: DO NOT FIGHT)
+  -`open rock` E-> Mouth of secret tunnel -Down-> other side
+  of Mount Kofu -> Grassy plain x3 -> Honorable Way
+  -> Tokugawa Commons
+(Gauntlet east push = wall; plateau bypasses it)
+```
+
+Tokugawa city (Commons ring; interiors hang off the ring):
+
+```
+                 Spirit Road N -> Cliff face -> jungle
+                              (TREETOPS: deadly insect, BAN)
+                              |
+   Castle gate (LOCKED      Crossroad ---- E ---- Tokugawa
+   both sides; trapdoor     N Palace            Commons ring
+   bypass via Tax Office)   S Shrine            + well (drink)
+          |                 W Mt Kofu           + bulletin board
+          |                 Up sky? untested         |
+   Daimyo Manor        Shrine of Tadaki     +-------+--------+
+   Tourist Info        (pagoda/statue)      |       |        |
+   Bushi Guard Hse                           W room  Tax      shops:
+   (exit E only)                        N Common   Office   Supply,
+                                        Rooms      (BANKER:  Sushi,
+                                        (RENT)     tax       Sake,
+                                        W Noh      collector) Hut of
+                                        Theather   D trap-   Spirits,
+                                        S Sake     door      Crematorium
+                                        House      |         (corpse
+                                                   v          buyer)
+                                              castle tunnel
+   East: rice paddy / farm house / beach (sand piper,
+   geoduck; west boulder LOCKED; S shallow ocean, no swim)
+```
+
+Castle interior (via Tax Office trapdoor; gate locked):
+
+```
+Tax Office -D-> Dusty room -> narrow tunnel N/E/N/N/W/W/W
+  -> board up -> Treasure room -> Throne mat -> Center court
+  -> Entrance to the court -> Eastern hallway -> Courtyard
+  -> Western hallway
+        |  N paper: Samurai training (master; guild probe
+        |           inconclusive)
+        |  S `open paper south`: Weapons room
+        |     -E paper-> An empty room -E paper->
+        |     Visitor's reception (S gate, LOCKED)
+        +-- Majestic bedroom / Noble's lounge /
+            Guard's quarters (off hallways/courtyard)
+```
+
+Shrine of Tadaki (statue/pagoda):
+
+```
+        Top level
+           |
+        Second level --E belt door-- Inside the statue
+           |            (W door = belt door, waist high)
+        Statue base ring
+        /            \
+Home of the fallen    Behind the statue -S-> Prayer floor
+honored (W; sohei     (shujenka + monks; exit N only;
+guards, do not fight)  guild probe inconclusive)
+
+  UNDER statue: man-made tunnel = BEASTLY MOSQUITO, BAN
+  (south exit unmapped on Fred's order)
+```
+
 ## What is NOT mapped (honest remainder)
 
-- Tokugawa city itself (Shogun Castle, Pagoda, Tokugawa Commons, inn,
-  bank, temple, guilds) — all east of Scrof's gate / the Gauntlet, unreached.
+- ~~Tokugawa city itself — unreached~~ REACHED session 149 via plateau;
+  city/castle/shrine mapped sessions 149-151 (sketches above). Still
+  open: mosquito tunnel south exit (banned), jungle past cliff face,
+  bamboo dirt path (refused), beach west boulder (locked), castle
+  gate key, Crossroad Up, guildmasters unproven.
 - The south beach beyond ~3 rooms south of the landing.
 - Rocky shallows (west of the landing) — never entered.
 - Below Deck / hull of M'Lady beyond the empty hull (south exit dark).
