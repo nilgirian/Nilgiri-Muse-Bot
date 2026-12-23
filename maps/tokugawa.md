@@ -375,8 +375,8 @@ Tax Office -D-> Dusty room -> narrow tunnel N/E/N/N/W/W/W
   -> board up -> Treasure room -> Throne mat -> Center court
   -> Entrance to the court -> Eastern hallway -> Courtyard
   -> Western hallway
-        |  N paper: Samurai training (master; guild probe
-        |           inconclusive)
+        |  N paper: Samurai training (master; GUILDMASTER
+        |           confirmed s152)
         |  S `open paper south`: Weapons room
         |     -E paper-> An empty room -E paper->
         |     Visitor's reception (S gate, LOCKED)
@@ -395,7 +395,7 @@ Shrine of Tadaki (statue/pagoda):
         /            \
 Home of the fallen    Behind the statue -S-> Prayer floor
 honored (W; sohei     (shujenka + monks; exit N only;
-guards, do not fight)  guild probe inconclusive)
+guards, do not fight)  GUILDMASTER confirmed s152)
 
   UNDER statue: man-made tunnel = BEASTLY MOSQUITO, BAN
   (south exit unmapped on Fred's order)
@@ -407,7 +407,7 @@ guards, do not fight)  guild probe inconclusive)
   city/castle/shrine mapped sessions 149-151 (sketches above). Still
   open: mosquito tunnel south exit (banned), jungle past cliff face,
   bamboo dirt path (refused), beach west boulder (locked), castle
-  gate key, Crossroad Up, guildmasters unproven.
+  gate key, Crossroad Up. (Guildmasters PROVEN s152.)
 - The south beach beyond ~3 rooms south of the landing.
 - Rocky shallows (west of the landing) — never entered.
 - Below Deck / hull of M'Lady beyond the empty hull (south exit dark).
@@ -625,17 +625,29 @@ guards, do not fight)  guild probe inconclusive)
   Tax Office S -> Tokugawa Commons, W -> Commons room
   (N Common Rooms, W Noh Theather), N -> Common Rooms.
   Default park is now rent, not encamp.
-- **Guild probes inconclusive:** shujenka (Prayer floor)
-  and samurai training master (Samurai training area,
-  N paper door off Western hallway; Weapons room S paper)
-  both answered `learn` with "You are not participating
-  in an apprenticeship." No teach offer tested; both
-  higher level, do not fight. Sohei guards, mosquito
-  tunnel, treetops, cilpesi leader bans unchanged.
+- **Guildmasters CONFIRMED (session 152):** session 151's
+  probes used cold `learn` (always fails). With the proven
+  verb: shujenka (Prayer floor) `teach me "bless"` ->
+  "The shujenka head monk of Tadaki teaches you the art
+  of \"Bless.\"" + "You can now learn it: learn <points>
+  Bless." Samurai training master (N paper door off
+  Western hallway) `teach me kick` / `teach me martialism`
+  -> "There is nothing more I can teach you of \"Kick\"."
+  (same for Martialism — both capped 80/80). Both are
+  guildmasters/teachers; do not fight either. Sohei
+  guards, mosquito tunnel, treetops, cilpesi leader bans
+  unchanged.
+- **Danger (session 152):** proud free oxen on the
+  plateau/thick steppes dropped Pavise to 39-45 HP with
+  autoflee PANIC failures — avoid; General Ox (Plateau
+  on the steppes, higher level) do not fight; tigers in
+  Sparse forest very tough, General Tiger + baby tigers
+  Under a shady tree west of north Sparse forest — avoid.
+  Paddy oxen manageable at full HP.
 - Hunting: beach sand piper / cute geoduck, rice paddy /
   steppes / sparse forest stepping wolf, cricket, ground
   hog, swallows, giant spider — Crematorium buys cleaned
   corpses 1gc, credited to account #0000-12DF.
 - Pavise sleeps in a **rented private chamber at Common
-  Rooms**, Tokugawa, from 23:53 PST 2026-12-22. XP
-  65,929, bank 4,074 gc.
+  Rooms**, Tokugawa, from 12:36 PST 2026-12-23 (session
+  152). XP 71,931, bank 4,157 gc.

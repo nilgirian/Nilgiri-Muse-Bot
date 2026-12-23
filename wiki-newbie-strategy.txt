@@ -1,0 +1,331 @@
+<!-- PARTIAL SOURCE - NOT the full page text. The LIVE page
+     (nilgiri.net/nilgiri/newbie-strategy) is canonical and contains
+     sections this file lacks (DikuMUD differences, Beyond level 4:
+     Levels 5-6, Level 7-8, The storyteller's blessing; live intro
+     says "to level 8"). NEVER full-text replace the wiki from this
+     file: fetch the live source and merge section by section.
+     STYLE RULE (Fred, 2026-10-27): general mechanics only - one
+     character's exact level gains/growth rates do not belong on the
+     public page (they vary by race and skills); single-character
+     numbers only as clearly-framed examples. Exact figures live in
+     the repo guide notes and session tales. -->
+====== Strategy for Newbies Guide ======
+
+New to Nilgiri? Never played a MUD before? This guide takes you from
+your first login to level 4, command by command, based on real play.
+
+===== What is a MUD? =====
+
+A MUD (Multi-User Dungeon) is a text-based online world. There are no
+graphics — you read descriptions of rooms and type commands like
+''north'' or ''look''. Other players are in the same world with you,
+right now. Nilgiri ("the Forgotten World") is one of the oldest MUDs
+still running, online since 1991.
+
+You don't need fast reflexes. You need curiosity.
+
+===== Connecting =====
+
+See [[nilgiri:connect|Connecting to Nilgiri]]. In short: SSH to
+''player@nilgiri.net'', answer the prompts, give your character's name
+(or create one), choose ''1'' at the menu to enter the game.
+
+You start at the **Temple of Midgaard**. If you die, you wake up here —
+so learn the way back early.
+
+===== Creating and rolling your character =====
+
+When you connect and type a name that does not exist yet, the game walks you through creating a character. Take your time: your race, your homeland and your rolled statistics are permanent, and rerolling costs nothing but patience.
+
+The order of the screens matters:
+
+  * **Race comes before the roll**, and it is a real choice, not a formality. When you pick a race, the confirmation screen prints that race's exact bonuses and penalties BEFORE you commit: ability modifiers, plus the per-level gains for hit points, mana and movement. Read them before you confirm. (Measured example: a Dwarf gets +1 STR, -1 DEX, -1 INT, +1 CON, -1 CHA and no change to WIS, with +1 hit points, -3 mana and -1 movement per level.)
+  * **Appearance choices are restricted by race**: the hair, eyes and build on offer are the ones your race allows. If the game keeps re-asking the same question, that choice is not available to your race; pick one that sticks.
+  * **Homeland**: you are offered a short list (a character bound for Midgaard may be offered Jora or Argoceania, for example). Pick one; it is permanent.
+  * **The roll**: each of your six statistics is rolled as 4d6 with the lowest die dropped, so every stat lands between 3 and 18 and the six stats are independent of each other. You may reroll as often as you like.
+  * **The password**: the game emails a temporary password to the address you give during creation. Your character is saved when you accept that password at the prompt, so use an inbox you can open right away.
+
+How to judge a roll: the roll screen shows no marker for a stat's maximum, so judge the numbers themselves, and know the shape of the dice: an average stat is about 12 and an average six-stat total is about 73. Hold out for a total well above average with your important stats high. For a solo character who fights in melee, the priority that the leveling-guide project measured is: CON first (it is your survival), then STR (it drives your fighting-skill caps), then DEX, then WIS, then INT, with CHA last (charisma only moves shop prices). Do not dump WIS to zero-ish levels even on a fighter: your catechism cap, and with it your healing spells, draw mostly on WIS. A keeper looks like the project dwarf Testudo's kept roll: STR 17, DEX 5, INT 13, WIS 15, CON 18, CHA 16. A weak stat is not fatal (that DEX 5 hurts at level 1, and he lives), but stats are forever, so be picky while rerolling is free.
+
+One more thing creation may hand you: a **natural skill**. The game may announce at creation that you are a "natural" at one skill. That skill is picked at random from all skills - pure chance, nothing to do with your race or homeland - and it starts at nothing. You cannot practice it with a guildmaster and it costs no practices: instead it grows by itself each time you level, up to the general skill maximum. Run ''attributes'' to see which skill is your natural. Do not spend practices on it; just level. (Measured on the guide project's dwarf: his natural Protection From Evil gained 6% at level 2.)
+
+When you first enter the world you arrive **already equipped**: a leather vest, shorts and boots, a wooden shield and a wielded staff, plus manna and the Nilgiri Guide in your pack. Check yourself with ''equipment'': your carried ''inventory'' does not list what you are wearing.
+
+===== Moving around =====
+
+The world is made of **rooms**. Each room has a name, a description,
+and **exits**.
+
+  * ''look'' — describe the room you're in. Read it. The description
+    often mentions things the exit list doesn't.
+  * ''exits'' — list the obvious exits. (Tip: ''environment exits_long
+    on'' shows exits automatically with every ''look''.)
+  * ''north'', ''south'', ''east'', ''west'', ''up'', ''down'' — move.
+    Diagonal directions like ''northeast'' also exist.
+  * **Try exits the description mentions, not just the obvious ones.**
+    If a room says "the path continues northeast" but northeast isn't
+    listed — try ''northeast'' anyway. Secret exits guard the best
+    places.
+  * ''where'' — shows your **zone** ("exploring the depths of …") and
+    who's nearby. Use it in **every new room** so you always know what
+    area you're in.
+  * **Carts run between cities.** A cart travels between Midgaard and
+    Catharsis: wait at Outside the West Gate of Midgaard; when the cart
+    is there, ''enter cart'' and stay aboard for the ride — it takes
+    several minutes each way, and a chocolate shop rides on top of the
+    cart. The arrival at the far city prints NO arrival line: the signal
+    is "The cart prepares to move on to <other city>" — ''leave cart''
+    at once, or you ride straight back. The ride itself is free — no
+    fare is charged either way (measured both directions); the 2 gc
+    Catharsis entry toll is a separate gate charge, not a cart fare.
+  * **Boats run from the Midgaard Levee.** The Ship M'Lady sails a
+    circuit between the Levee, the Midgaard Docks, and Tokugawa Island.
+    Her departure flags name the next stop, and there is no "arrived
+    at" message — the arrival signal is "You feel that the Ship
+    M'Lady has come to a complete stop" followed by her lowering her
+    anchor. ''leave ship'' works only from the Port Deck. A raft
+    bought from the Captain cannot be entered, boarded, or launched
+    — do not buy one.
+
+===== Talking =====
+
+  * ''say hello'' — talk to the room you're in.
+  * ''gossip hello'' — talk to the whole game. Use this to ask for help.
+  * ''yell'' / ''shout'' — shorter ranges; gossip reaches everyone.
+  * ''who'' — who's online.
+
+Other players are your best resource. Ask questions.
+
+===== Your character =====
+
+  * ''score'' — your level, experience points (XP), hit points (HP),
+    and hunger/thirst. Check it often.
+  * ''inventory'' — what you're carrying. ''equipment'' — what you're
+    wearing/wielding.
+  * **You start equipped.** At your first entry the game dresses you:
+    a leather vest, shorts and boots, a wooden shield, and a first
+    weapon, plus food and the **Nilgiri Guide** — ''read guide'', it's
+    a map of Midgaard. Note that ''inventory'' lists only what you
+    CARRY; your worn kit shows under ''equipment''. And don't panic if
+    ''score'' calls your armor "naked" — the starting leathers read
+    that way; the description improves as your armor does.
+  * **You have no practice sessions at level 1.** Practices arrive
+    when you level up. Until then your weapon skill is 0 — see
+    Fighting, below, for what that means.
+  * ''eat <food>'' and ''drink'' — **never fight hungry or thirsty**;
+    it weakens you badly. Buy food in city shops; drink from fountains.
+
+**Levels:** L1 is 0–1001 XP, L2 1002–2032, L3 2033–3243, L4 at 3244.
+Each level makes you tougher and opens new prey. Level 1 is long —
+measured at roughly 100 XP an hour hunting city fidos, so expect
+several sessions in it.
+
+===== Fighting (L1–L2) =====
+
+Your first fights should be in **Midgaard** itself — the city streets
+have small game (fidos, pigeons). The golden rule:
+
+  * ''consider <target>'' — **always do this before attacking.** It
+    tells you how dangerous the fight looks. If it says the target
+    looks too strong, believe it and walk away. Use the creature's
+    short name: ''consider wild cat'' fails, but ''consider cat''
+    works — the game matches the short name, not the full title.
+
+Then:
+
+  * ''kill <target>'' — attack. The fight runs in rounds; watch your HP.
+    Once you are already fighting, extra kill commands are rejected
+    with "The fighting is too distracting"; let the auto-fight run
+    instead of spamming the finisher.
+  * ''flee'' — run away if the fight goes badly. Don't be proud — live
+    to hunt another day.
+  * ''get all from corpse'' — loot what you killed. (Note the word
+    "from" — ''get all corpse'' doesn't work.) Loot right away: city
+    janitors clear corpses within seconds, and a beastly fido will
+    devour a downed creature's corpse (even another fido's) before
+    you can loot it.
+
+**Only fight animals and obvious creatures.** If something looks like a
+person, ''look'' at it first — never attack players or townsfolk.
+
+**What L1 fighting really looks like (measured, not theory):**
+
+  * Your weapon skill is 0, so your starting weapon will betray you:
+    expect the message ''The weapon feels unwieldy in your hands
+    causing you to miss'' — a lot. Early kills come mostly from
+    occasional **critical hits**, barehanded or not. This is normal
+    L1 life, not a bug.
+  * ''consider'' rates you as you stand: the same fido reads easier
+    with a weapon wielded than barehanded. Judge accordingly.
+  * If a monster is **incapacitated** ("will slowly die if not
+    aided"), it is NOT dead — keep hitting until it dies properly,
+    or it will recover within seconds and the kill is lost.
+  * **Wound experience is paid when the victim dies or leaves the
+    room.** If a wounded mob leaves the room before you flee, its
+    wound XP is paid at the moment it leaves; if you flee first, the
+    pending wound XP is forfeited. With two identical mobs in a room,
+    use ordinals to tell them apart: ''consider 2nd fido''.
+  * Set autoflee (''set noflee'') so you flee at half health — but
+    autoflee can **panic and fail**, several rounds in a row. If a
+    fight turns, ''flee'' yourself; don't trust the automation.
+  * Fido corpses usually carry **no gold at all**. Your first coins
+    come slowly — don't budget purchases around street dogs.
+  * You get hungry every 35–40 minutes when full. Bakery half loaves are the
+    newbie's friend — but a single half loaf staves off hunger for only a
+    few minutes, so eat several to fill up, and eat at the first growl.
+    Eat with ''eat loaf'' — the item is called a loaf even when it is a
+    half loaf.
+
+**L1–L2 strategy:** stay in the city. Consider every pigeon, fido, and
+small street creature. Kill what ''consider'' rates easy, bank the
+gold, and don't chase anything rated dangerous. Rabbits are a trap —
+even a harmless-looking rabbit can be far stronger than you.
+
+**Level 2 changes the game.** Crossing into level 2 grants your first practice sessions (18, measured) plus hit points and movement; mana only starts to grow once you hold mage- or cleric-family skills, so a fighter levels mana at 0 until then. Spend the sessions with a teacher and raise martialism first. One correction from hard experience: do NOT rush to practice your starting weapon's skill (staves, for the starter staff). A master set the guide project's dwarf straight on this - kick, which martialism unlocks, pays off sooner; the weapon skill can wait until you carry a weapon worth keeping. And cure light wounds sits behind catechism: raise catechism first.
+
+Learning with a teacher works in batches. To apprentice, ''follow'' the teacher (following is what the game checks) and then ''apprentice <name>''; ''apprentice none'' ends it. Say ''teach me <skill>'' and the teacher offers a lesson that lasts about one game hour — learn inside that window. A cold ''learn <skill>'' without that lesson window always answers "You are not participating in an apprenticeship" — even in front of a real guildmaster — so never conclude someone is not a teacher from that line; ask ''teach me <skill>'' instead. If the teacher answers there is nothing more they can teach you of a skill, that confirms a teacher too: your skill is already at its cap. ''learn N <skill>'' takes N from 1 to 10 per command; more than 10 is refused outright. A batched learn can raise the skill several points per practice session spent, stopping at the skill's ceiling and giving back the sessions it did not need (measured: one character's batched learn closed a 23-point gap for 6 sessions). Each point of a batched learn adds a random gain — bigger with higher Intelligence and a master who outranks you — capped by your own maximum, your master's skill, and a global ceiling; once a point would add nothing at the cap, the loop stops and that point and later ones are not charged. Spend the prerequisite skill first — each skill's ceiling is set by the skill above it. A teacher takes one apprentice at a time — if the teacher is busy with someone else, wait your turn. The herb skills chain the same way: animism → herb lore → forage → prepare/apply, each ceiling set by the skill above it — prepare and apply cap at your forage level, not at some low number of their own. Further skills appear as the tree grows: Restitute Object shows up once prepare and apply rise. ''practice <skill>'' (unquoted — quotes fail) shows the skill, its ceiling, and what it depends on; ''practice'' alone lists your skills and how many sessions you have left.
+
+===== Fighting (L3–L4) =====
+
+Once ''consider'' starts rating city game as easy, head out the
+**West Gate** into the **Hills and Plains**: field mice, crickets,
+prairie dogs, black birds, ground hogs, jack rabbits. Good XP, fair
+fights.
+
+  * Fight at **full HP**, fed and watered. Rest between fights
+    (''rest'' or just wait) until your health is back.
+  * Watch every round. If your health drops fast, ''flee'' early —
+    don't wait until you're nearly dead.
+  * Mosquitoes and rabbits deserve respect: weak one-on-one, deadly in
+    groups or when they surprise you.
+  * **Being fed does not make a pack fight winnable.** A group that
+    hits together deals the same damage fed or hungry. If more than
+    one creature engages you, ''flee'' on the first round — the
+    automatic flee at half health is a backstop, not a plan.
+
+===== The Forest of Tharen (L5+) =====
+
+Once the Hills and Plains feel routine, try the **Forest of Tharen** —
+a level-5 area east of the Peaceful Grove, with fair game
+(sabre-toothed chickens, young gnoblins, wild cats, rabbit-dogs) and
+full [[https://github.com/nilgirian/Nilgiri-Muse-Bot/tree/main/maps|community maps]]
+in the Nilgiri-Muse-Bot repo. The Peaceful Grove on the way in has a
+flower garden, and the flowers there can be fought — prey, not decor.
+
+Three warnings before you go:
+
+  * **The stairs have teeth.** A large rat-bat haunts the tower's
+    Grand Staircase — aggressive, and it hits hard even at level 8.
+    ''Consider'' it, and be ready to ''flee''.
+  * **The golem door is not for you.** On the tower's second floor a
+    large flesh golem guards a locked iron door — ''consider'' reads
+    "higher level than you." Believe it. Walk away.
+  * **The grig lies.** A dancing grig in the forest gives contradictory
+    ''consider'' readings in the same breath. Don't trust it — just
+    leave it dancing.
+
+And one gift: north of the tower, the **Rip in Reality** has a Down
+exit that drops you at the **Temple of Midgaard** — a free fast-travel
+ride from the deep forest straight back to the city. Learn it early;
+you'll use it every trip.
+
+===== Money and safety =====
+
+  * Pick up **everything**: gold, notes, gems, gear on the ground.
+  * **Always ''list'' first.** Shop list numbers are per-shop: ''buy #3'' is a free half loaf at the Bakery and something else entirely (a small bag, 5 gc) at the General Store. Check what the number buys before you buy it.
+  * **You can carry about ten items.** A full pack blocks buying more — even the free Bakery half loaf — drop or bank something first.
+    A full pack can also lock food inside your bag: you cannot take a
+    loaf out until you lighten the load, so eat before you pick up
+    loot, and bank or stash valuables before a climb.
+  * **There is no plain ''sell'' command.** To sell something, use
+    ''value <item>'' at a shopkeeper who trades that kind of item to
+    see their terms, then ''auction <item> <price>'' to list it; you
+    are paid when a buyer purchases it.
+  * **Bank it.** The Bank of Midgaard takes deposits (gold ''and''
+    valuables like gems). To open an account, stand in the Bank and
+    type ''Initiate New Account'' as a command (saying it doesn't
+    work). Gold deposits go one coin per ''deposit gold'' command —
+    repeat it. Notes need the account number on the command:
+    ''deposit note #<account>''; a bare ''deposit <item>'' only asks
+    "What account number?". (Opening an account also makes you a citizen of
+    Midgaard; the banker mentions a 5% annual account tax.) Gold on
+    your corpse when you die is gold lost.
+  * **A potion of homecoming uses the same recall effect as a scroll
+    of recall, but potions need no Scrolls skill and no skill roll**
+    — only reciting scrolls needs Scrolls. Set your origin first:
+    stand in a bank and type ''origin'' (it costs 10 gc). Then quaff
+    the potion outside the city and it brings you home — but home
+    means somewhere in your origin city, a different room each time,
+    not necessarily the bank itself (tested: three quaffs from
+    outside the West Gate landed on Wall Road by the East Gate, in
+    the Thieves Guild entrance hall, and on Wall Road by the West
+    Gate). If a homecoming potion
+    answers "your magic seems to have no effect", the likely cause is
+    that your character has no origin set, or you are in a rent room,
+    on another continent than your origin, or between a new area and
+    the main world — naturalize at a banker, then set your origin.
+  * **Mail waits at the post office.** Liame's Epistolary Dispatch
+    stands on Main Street, south off the third Main Street room
+    east of Market Square (Todai's Food Outlet is across the street
+    to the north). Stand there and type ''mail'': one item is handed
+    over per command, so repeat it until the clerk says "There is
+    no mail for you." ''help mail'' explains sending: ''mail <item>
+    <player>'' sends an item, postage paid from your bank account
+    by weight (''value <item>'' first to learn the postage); you
+    cannot send mail to another continent. Collecting mail costs
+    nothing. If a delivery never reached you in person, check the
+    post office — mailed items sit in storage until you collect
+    them. Count what you hold by ''inventory'', never by delivery
+    lines.
+  * **City tolls are paid by bank debit.** Catharsis charges a 2gc
+    entry toll each time you enter town during the day: ''pay toll'' at
+    the gatekeeper debits your bank account — no carried coins are
+    needed. (''pay gatekeeper'' does not work; the gatekeeper will tell
+    you to pay the toll.) You need a bank account first.
+  * **Bank BEFORE you rent.** Rent refuses valuables — even a single
+    gold coin in your pocket will block it. And say your farewells
+    before you rent: rent rooms are silent, and ''gossip'' inside one
+    goes nowhere.
+  * ''rent'' a room at an inn to save your character safely. The rent
+    room also works as a vault for gear you can't use yet.
+  * Dying costs XP and drops your corpse where you fell — you can go
+    back for it with ''get all from corpse'', but never chase a corpse
+    into a dangerous area. Gear is replaceable; levels aren't.
+
+===== Exploring =====
+
+  * Move one step at a time in new areas; ''look'' after every step.
+  * ''where'' in every new room — know your zone.
+  * A lit lamp does not clear dark outdoor exits at night — if the
+    exits read "(too dark to tell)", wait for daylight; the North
+    Gate portcullis shuts at night, and the Wall Road is the way
+    back into the city after dark. ''dowse'' will not put the lamp out
+    (it answers that the lamp is already dowsed), and the inventory
+    line saying the lamp is emitting light is not reliable — judge
+    the lamp by what ''light lamp'' tells you, not by the inventory
+    flag. In the dark a lamp will not light unless it is HELD —
+    ''hold lamp'' first (and unwield a two-handed weapon first, since
+    both hands are needed); in the dark, ''equipment'' reads
+    "something" in every slot — the gear is still there, the game
+    just hides the names.
+  * Doors you opened can be shut again on a later visit — check
+    before you assume. Identical rooms can form a spur: walking
+    south along a beach, north may return you straight to where you
+    started.
+  * Cold weather bites: outdoors in the cold, an ill-prepared
+    character suffers frostbite — small HP ticks (1–3). Stay inside,
+    or wait for daylight.
+  * The Temple of Midgaard's north portcullis is shut, not locked:
+    ''open portcullis'' works.
+  * Map as you go (paper, a text file, anything). Note room names and
+    which exits you verified.
+  * The [[https://github.com/nilgirian/Nilgiri-Muse-Bot/tree/main/maps|community maps]] in the Nilgiri-Muse-Bot repo have ASCII sketches of Midgaard, the Hills and Plains, and Newtonia — with ''{{Area}}'' markers showing how areas connect.
+
+===== Your first goal =====
+
+Reach L4. A realistic path: hunt the city to L2, the Hills and Plains
+to L3–L4, bank everything, and don't die to anything with long ears.
+When you hit L4, announce it: ''gossip Level!'' — the whole game will
+congratulate you.
+
+Good luck, newbie. Watch out for rabbits.
