@@ -98,8 +98,8 @@ sleep there tonight, and the map is bigger than it was.
 ## Token cost
 
 - Meter (free weekly limit, resets Dec 24 1:30 PM PST):
-  PRE-LAUNCH 36% -> SHUTDOWN 39% -> POST-CLOSEOUT 39%
-  (session share 3, closeout share 0).
+  PRE-LAUNCH 36% -> SHUTDOWN 39% -> POST-CLOSEOUT 40%
+  (session share 3, closeout share 1).
 - Driver tokens: leg 1 and leg 2 counters LOST (VM
   restarts; workflow records show 340 and 441 tool calls,
   token counts lost); exit leg 656,269 input / 2,808
