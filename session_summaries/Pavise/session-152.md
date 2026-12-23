@@ -111,8 +111,8 @@ answered.
 ## Token cost
 
 - Meter (free weekly limit, resets Dec 24 1:30 PM PST):
-  PRE-LAUNCH 40% -> SHUTDOWN 44% -> POST-CLOSEOUT TBD
-  (session share 4, closeout share TBD).
+  PRE-LAUNCH 40% -> SHUTDOWN 44% -> POST-CLOSEOUT 44%
+  (session share 4, closeout share 0).
 - Driver tokens: leg 1 LOST (VM restart, 183 tool
   calls); leg 2 59,116,541 input / 40,892 output tokens,
   378 tool calls; leg 3 LOST (VM restart, 26 tool
