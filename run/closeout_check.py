@@ -36,9 +36,19 @@ sold = num(grab(r"Corpses sold: \*\*(\d+)", stat, "corpses").group(1))
 kick = grab(r"Kick: \*\*(\d+) kick commands\*\* in log, (\d+) landed", stat, "kick")
 l10 = num(grab(r"L10 at ([\d,]+)", stat, "L10 threshold").group(1))
 
+corpse_line = grab(r"Corpses sold:.*", stat, "corpse line").group(0)
+bands = [int(n) for n in re.findall(r"L\d+[–-]L\d+ band (\d+)", corpse_line)]
+
 checks = [
     ("XP delta", xp1 - xp0 == dxp, f"{xp1:,}-{xp0:,}={xp1-xp0:,} vs +{dxp:,}"),
     ("species sum = kills", species_sum == kills, f"{species_sum} vs {kills}"),
+    # Corpse income by level band (Aegis mission): bands must sum to the
+    # total sold, and the guide must carry the same total. Tales without
+    # bands (Pavise) skip both checks. Session 153 shipped 224 total
+    # against bands 46+57+122=225 because neither was checked.
+    ("corpse bands sum = sold", not bands or sum(bands) == sold,
+     f"{'+'.join(map(str, bands))}={sum(bands)} vs {sold}" if bands else "no bands"),
+    ("guide corpses agrees", not bands or f"{sold} corpses / {sold} gc" in guide.replace("\n", " "), ""),
     ("guide XP agrees", f"{xp0:,} -> **{xp1:,}** ({dxp:+,}" in guide.replace("\n", " "), ""),
     ("guide bank agrees", f"{acct} {b0:,} -> **{b1:,} gc**" in guide.replace("\n", " "), ""),
     ("guide kills agrees", f"{kills} {char}" in guide.replace("\n", " "), ""),
