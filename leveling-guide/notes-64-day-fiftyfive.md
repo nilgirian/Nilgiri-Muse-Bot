@@ -24,12 +24,12 @@ Race matters for the chain: a WIS/INT build (Dwarf WIS unpenalized) caps Catechi
 
 ## Corpse-sale income by level band
 
-- 224 corpses / 224 gc in 12 hours (1 gc each, slaughterhouse meatpacker): L1–L2 band 46 gc, L3–L4 band 57 gc, L5–L6 band 122 gc (includes exit leg).
+- 225 corpses / 225 gc in 12 hours (1 gc each, slaughterhouse meatpacker): L1–L2 band 46 gc, L3–L4 band 57 gc, L5–L6 band 122 gc (includes exit leg).
 - Clean every corpse (`get all from corpse`) before carrying it to sell; janitors and rot take unclaimed corpses within seconds.
 
 ## Comparison: Aegis vs Testudo vs Pavise, day one
 
-- **Aegis (Dwarf, Sanctuary build):** Level 6, XP 11,236, 296 Aegis kills, bank #0000-12FB 0 -> **1,140 gc**, corpse income 224 gc, 0 deaths in ~12h. Sanctuary learned L5, capped L6.
+- **Aegis (Dwarf, Sanctuary build):** Level 6, XP 11,236, 296 Aegis kills, bank #0000-12FB 0 -> **1,140 gc**, corpse income 225 gc, 0 deaths in ~12h. Sanctuary learned L5, capped L6.
 - **Pavise (Ogre fighter):** day one Level 3, XP 3,037, 109 kills, bank 1,190 gc, 99 corpses sold. Martialism/Double Hit far higher (74/51) but Catechism capped at 46 (WIS 10) — Sanctuary never reached on his 1-to-10 road; Bless stopped at 40/46.
 - **Testudo (Dwarf):** creation day was rolls and verification only (573 rolls); his grind built the map and the guide the later characters now run on. Same Dwarf WIS advantage as Aegis, spent on herb tree instead of Sanctuary.
 - Verdict: the mapped road + Sanctuary chain is much faster to Level 6; bank ends similar because corpse income replaces starting-note spending. Harder prey (goat) becomes safe a level earlier under Sanctuary.

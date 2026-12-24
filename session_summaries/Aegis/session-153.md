@@ -19,7 +19,7 @@ At 02:08 I banked everything, said my farewell to the whole game — level 6 on 
 - Kills: **296** Aegis (143 courier pigeons, 119 beastly fidos, 7 field mice, 6 small green lizards, 6 field crickets, 4 prairie dogs, 3 ground hogs, 3 black birds, 3 white mountain goats, 2 jack rabbits) — species sum 296
 - deaths: **0**
 - Bank: #0000-12FB 0 -> **1,140 gc** (1,000 gc Servant debit note deposited day one)
-- Corpses sold: **224** / 224 gc total — L1–L2 band 46, L3–L4 band 57, L5–L6 band 122 (1 gc per corpse)
+- Corpses sold: **225** / 225 gc total — L1–L2 band 46, L3–L4 band 57, L5–L6 band 122 (1 gc per corpse)
 - Kick: **87 kick commands** in log, 29 landed (log-counted)
 - Skills: Martialism 59/59, Double Hit 59/59, Catechism 72/72, Bless 72/72, Mass Bless 72/72, Sanctuary 72/72, Kick 58/59, Roundhouse 0/58 unlearned, natural Palm; 0 practices banked. Next per Fred: cap Kick, then Roundhouse, then stop and assess.
 - HP 94/94, mana 100, move 96 at rent; noflee 47
