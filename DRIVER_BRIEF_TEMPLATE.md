@@ -329,7 +329,14 @@ looks like, what to do with leftover time.]
   is mandatory — "write the corpse off" is not the default. Only skip
   the attempt when it is clearly unsafe (off-limits zone, darkness with
   no lamp, or the death room itself is still dangerous), and say why in
-  the log.
+  the log. **DEATH-RECOVERY ORDER (Fred, 2026-12-30, session 160):**
+  on death, corpse retrieval comes FIRST — use Dootif's retrieval
+  service (or a safe corpse run) before buying anything, then
+  re-equip your original gear from the rent room where the retrieved
+  corpse lands. Buy replacement equipment ONLY if retrieval fails or
+  the corpse is unrecoverable. (Session 160: Aegis wasted 270 gc on
+  an Armory set bought before Dootif retrieval returned his original
+  gear to the rent room.)
 - Record rooms by name+description identity; verify each exit by moving
   (never assume reverse movement returns to the same room — MUD geometry
   is not always consistent).
