@@ -1,0 +1,31 @@
+# Session 160 — Aegis — 2026-12-30 (10:00–21:45 PST, Tokugawa explore, first death)
+
+## The tale
+
+I woke in the Grunting Boar at level 10 at last and said so to all Nilgiri, once, then sailed for Tokugawa to explore beyond the mountain. The ship M'Lady took me from the river south of the Levee to the sandy beach, and I climbed the cliff path, lit my lamp, shouldered through the boulder, and ran the foul maze — where the cilpesi pack in The Stench nearly tore me apart before my panic carried me east. I found the steps up to the plateau, passed the cilpesi leader on his pissing ground without fighting him, opened the rock into the secret tunnel, and came down the other side of Mount Kofu to the Tokugawa Commons, whole and hungry and pleased with myself.
+
+Then I explored, and exploration bit. The Crossroad's Up exit led through the sky to a dense, misty cloud, a dead end above the world. The castle gate stayed locked from both sides, and though I asked guard and monk and daimyo and clerk, nobody would tell me who holds its key. The shrine statue, the Prayer floor, the manor, the rice paddy and the east beach all gave up their rooms. But north of the Commons, down from the Cliff face, a path runs around a fortress in a land meant for far stronger folk, and there a deadly insect found me. Sanctuary was on me and it did not matter: one sting took most of my strength, my flee failed in panic, and the second sting killed me where I stood. I woke in the Temple of Midgaard in borrowed clothes, poorer by a great bite of experience, my tin armor and diamond rings lying on a corpse I could not walk back to.
+
+So I did what the orders said. I re-geared first at the Armory — breast plate, bronze shield, tan cap and pants — bought a bag and lamps, and paid Dootif's aerial servant to fetch my corpse; it came to my rent room in Midgaard, gear and all, where it still lies. Then I sailed back to Tokugawa the same day and kept exploring. I found the east side of Scrof's gate, where Scrof himself holds the red gate key and would not answer me. I mapped the steppes and the sparse forest edge, where a giant spider drove me out and tigers watched from under a shady tree, and one room of green-glowing jungle where Lord Haroki stood with a tiger and a falcon and I retreated at once. The Gauntlet stood empty both ways, its silver and gold notes gone. The blue cave rock would not budge for my strength. The bamboo path still refused me, the beach boulder stayed locked, and the shallows scared me off with a shout.
+
+The world blinked out eight times and each time I came back standing where I had stood, silent, and went on. I hunted pipers and geoducks, crickets and hogs and swallows, sold every corpse at the Crematorium, and slowly earned back what death had taken, until my experience stood above the level 10 line again. Koala told me Subterfuge wants water breathing and lies east from Midgaard; I thanked him and noted it for another day. At last I deposited my coins with the tax collector, said good night to Nilgiri, and rented a private chamber at the Common Rooms — where, to my surprise, my own stung corpse already lay among the stored stock, still emitting light. I closed the door on Tokugawa, explored and mapped and survived, mostly.
+
+## Stat block
+
+- Level: 10 (retained through death below the 68,050 threshold, re-crossed late session; 1 practice banked unspent)
+- XP: 69,489 -> **68,901** (-588 net; death -8,688 with 103 owed back, gross gains 7,997 by closeout script; L10 at 68,050)
+- Kills: **131** Aegis (40 sand pipers, 20 crickets, 19 cute geoducks, 17 ground hogs, 13 European swallows, 9 stepping wolves, 8 African swallows, 4 flying squirrels, 1 giant spider) — species sum 131; cumulative 2,297
+- deaths: **1** (deadly insect, path around fortress down from Cliff face; first career death; Dootif retrieval 218 gc to Midgaard rent room, re-geared Armory, returned Tokugawa same leg)
+- Bank: #0000-12FB 2,546 -> **2,085 gc** (-461 net: +129 corpse sales and coin deposits, -218 corpse retrieval, -270 re-gear, -27 lamps, -5 bag, Storyteller/shrimp/jug spending; park balance verbatim at Tax Office)
+- Corpses sold: **129** / 129 gc this session — L10+ band 129 (Crematorium 1 gc, sell-after-every-corpse sell-by-name); cumulative 1,951, cumulative bands 46/57/191/648/843/166; refusals 0, carry-full 0, rot gap 1
+- Kick: **360 kick commands** in log, 59 landed (many queued no-target); Bash 283 commands; own Sanctuary and Bless cast throughout (72% chain), Cure Light Wounds as needed
+- Skills: Martialism/Double Hit/Kick/Roundhouse/Bash/Block 59/59, Catechism/Bless/Mass Bless/Sanctuary/Cure 72/72, Palm natural; HP 148/148, mana 100, move 105/105 at rent; noflee 74; weight 158 lb at rent; replacement gear worn (tan cap, breast plate, tan pants, black boots, bronze shield, small mace), original tin/diamond gear on corpse in Midgaard rent room
+- Speech: greeting once unsigned thereafter; gratz sent for a level announcement; Subterfuge directions asked on Fred's order, Koala answered (water breathe, east from Midgaard), thanked; farewell unsigned; no death gossip, no signature
+- Discoveries: Crossroad sky/cloud dead end; Scrof east side holds red gate key, gate locked both sides; castle gate key holder unknown (asked 20+ NPCs); Stench bypass trash N-E-N-E; More/Thick steppes, Sparse forest edge, Under a shady tree (General/baby tigers), Jungle 2 rooms (Lord Haroki + tiger); Rocky shallows refused; north beach spur 11 rooms, south 6; ship Crew's Quarters/Below Deck; blue cave rock too heavy at STR 15; Gauntlet empty, notes absent; deadly insect also on Cliff-face-down fortress path (new ban)
+- Disruptions: 8 VM reboots/relay deaths (11:02, 13:01, 14:47, 15:57, 17:13, 18:28, 19:44, 21:24 PST), each relaunched on remaining budget, no re-greeting, no link-loss XP dip
+- Shutdown: park began AT 21:45 PST — Tax Office deposit, farewell unsigned, rent Common Rooms private chamber Tokugawa, klick; EXITED + RUNTIME CLEANED verified in log
+
+## Token cost
+
+- Meter: PRE-LAUNCH 37% of free weekly limit → SHUTDOWN 47% (session share 10%); post-closeout reading in operator report
+- Driver/operator tokens: not separately metered this session; meter readings above are authoritative

@@ -651,3 +651,41 @@ guards, do not fight)  GUILDMASTER confirmed s152)
 - Pavise sleeps in a **rented private chamber at Common
   Rooms**, Tokugawa, from 12:36 PST 2026-12-23 (session
   152). XP 71,931, bank 4,157 gc.
+
+## Session 160 — Aegis explore (2026-12-30, L10, first death)
+
+- **NEW BAN: Cliff face DOWN ground path around fortress**
+  (L15-20 zone, sign warns deadly insects north): deadly
+  insect stung through Sanctuary 148->47, autoflee PANIC
+  failed, second sting killed Aegis (-8,688 XP, 103 owed).
+  Dootif retrieval 218 gc total (62 corpse + loose items),
+  corpse/gear to Midgaard rent room; re-geared Armory and
+  returned same leg. Treetops/mosquito bans held; one
+  batched-move overshoot into treetops, retreated unharmed
+  — never batch moves toward Cliff face.
+- **Crossroad Up mapped:** Up in the sky -> High up in the
+  sky -> On a cloud -> Dense, misty cloud (Down only, dead
+  end, no mobs/objects). See {{Tokugawa Sky}} maps/tokugawa-sky.md.
+- **Scrof east side found:** A tunnel into Mount Kofu west
+  of the other side of Mount Kofu holds 2 fat demons;
+  Scrof (higher, shiver) holds **the red gate key**; gate
+  locked both sides, asks unanswered. Castle gate key
+  holder still unknown (20+ NPCs asked, no answers).
+- **Stench bypass proven:** trash Foul tunnel N->E->N->E
+  reaches east of The Stench, then E/S/S/E/E steps.
+  Gauntlet empty both ways session 160; silver/gold notes
+  absent. Blue cave rock `open rock` too heavy at STR 15
+  (13+ tries), not entered.
+- **Beaches/ship:** Rocky shallows west refused ("Ahh!!
+  Scary water!!"); north beach spur 11 rooms, south 6,
+  both return directly to landing. Ship Below Deck:
+  Hull -> Crew's Quarters -> Below Deck x2.
+- **Wilderness east/north:** More/Thick steppes, Sparse
+  forest edge, Under a shady tree (General + baby tigers,
+  spiders pursue/attack sleepers), Jungle 2 rooms (Lord
+  Haroki + tiger). See {{Tokugawa Wilderness}}
+  maps/tokugawa-wilderness.md. Oxen/tigers avoid-list held.
+- Commons/castle/shrine/manor/paddy interiors completed
+  verbatim in handbacks; bamboo path still refused, beach
+  west boulder still locked. Parked rented Common Rooms
+  21:45 PST, bank #0000-12FB 2,085 gc, XP 68,901.
