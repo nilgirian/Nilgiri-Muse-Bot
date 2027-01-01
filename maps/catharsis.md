@@ -337,3 +337,12 @@ sunset). The cart from Midgaard stops Outside the gate to Catharsis.
   is entered from the sides, not threaded north-south.
 - The cart's "prepares to move on" line is the only arrival signal — see
   "Cart timetable" above; a 120-second block can miss it entirely.
+
+## Subterfuge taught here (session 161, 2026-12-31)
+All three guildhouses (Tuu, T'shrit, Edanomel) teach Subterfuge
+to anyone: `teach me subterfuge` -> "The guildmaster of the
+<house> teaches you the art of \"Subterfuge.\"" then
+`learn 1 Subterfuge` = +1% for 1 practice (Aegis 0->1/33).
+Animism/Elementalism refused: "That is not taught in this
+guild. I teach the art of Subterfuge." This breaks Midgaard's
+loop (Thieves Bar requires Subterfuge >0, guildmaster behind it).

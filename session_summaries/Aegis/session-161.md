@@ -1,0 +1,31 @@
+# Session 161 — Aegis — 2026-12-31 (14:00 PST–01:46 PST Jan 1, Subterfuge scout, New Year)
+
+## The tale
+
+I woke in the Common Rooms at Tokugawa wearing the Armory set I had bought in a panic the day before, and there in the rent chamber lay my own stung corpse with my true gear on it — tin crown, copper bracelets, tiny diamond rings, tin crest and chest plate, bronze warhammer. I dressed myself properly again, stored the Armory pieces in the chamber (the boots and mace exploded when I dropped them, which taught me something about cursed stock), said hello to Nilgiri once, and went west: over the plateau past the cilpesi leader, through the foul maze, down to the beach, and home to Midgaard aboard the Ship M'Lady. The Storyteller wrapped me in Sanctuary and Bless, I filled my bag with loaves, and I headed east out of the East Gate to scout for Subterfuge, which Koala had said wants water breathing.
+
+East of Midgaard the marsh path runs to a cairn in the foggy moor, and below that cairn a tunnel runs under the moor. I followed it east and found a refuse pit, and the pit found me: a flind bruiser and his females pounded through my Sanctuary and killed me at the bottom. Dootif's servant fetched my corpse to my rent room, I put my own gear back on without buying a thing, and — foolishly, by another door — I came at the same pit from Saf's Keep's basement and died there a second time, fleeing in a loop between its levels. The refuse pit is banned now, all its doors. Saf's Keep itself is a flind-held tower east of the moor; its library pack killed me a third time, and a sewer shaft took me a fourth when my own autoflee carried me onto a ledge over a pit of maggots. Four deaths in a day. My experience fell from near seventy thousand to under thirty-nine, and still I kept level 10, which is either mercy or arithmetic.
+
+But the scouting paid. My own practice list had carried Subterfuge at nothing all along, and the Thieves Bar in Midgaard threw me out by the throat for knowing none of it — the guildmaster sits behind the bar you cannot enter until you already know the art. Water breathing, the other road, is a druid spell behind two other arts at fifty each, a road of many practices. Then Koala answered my one question to all Nilgiri: Catharsis, the thief guildhouse. I rode the cart there, and all three guildhouses of that hanging-garden city — Tuu, T'shrit, and Edanomel — teach Subterfuge to anyone who asks. On Fred's order I spent my one banked practice and gained a single percent, and when I came home the Thieves Bar let me in like I belonged there. Behind it is a secret yard with a well that drops one way into the sewers; I fell down it, mapped my way out under the Dump, and lived.
+
+The world blinked out nine times and each time I came back standing where I had stood, silent. I hunted fidos and pigeons to earn back what the flinds had taken, sold their corpses one by one, answered Fear's bug reports and filed them in his name, and at midnight I stood awake in Temple Square and wished all Nilgiri a Happy New Year. Sin wished it back. Then I deposited my coins, said good night, rented my chamber at the Grunting Boar, and slept into the new year knowing one percent of Subterfuge — which is one percent more than I knew at breakfast.
+
+## Stat block
+
+- Level: 10 (retained through four deaths below the threshold; L10 at 68,050; Subterfuge learned 1/33, 0 practices left)
+- XP: 68,901 -> **45,035** (-23,866 net; four deaths plus a -2,617 link-dead dip, gross gains 6,733 by closeout script)
+- Kills: **239** Aegis (108 beastly fidos, 103 courier pigeons, 9 small spiders, 6 stray cats, 4 grungy sewer rats, 3 dragonflies, 2 each annoying mosquitoes/small bats/black crows) — species sum 239; cumulative 2,536
+- deaths: **4** (refuse pit x2 via Flind Moor tunnel and Saf's Keep basement, Saf's Keep Library bruiser pack, sewer deep shaft autoflee; cumulative 5; Dootif retrieval each time, original gear re-equipped, no replacement purchases)
+- Bank: #0000-12FB 2,085 -> **2,147 gc** (+62 net: corpse sales and gem/note/coin deposits against Dootif fees, Storyteller fees, tolls and a map; final balance verbatim)
+- Corpses sold: **204** / 204 gc this session — L10+ band 204 (sell-after-every-corpse sell-by-name); cumulative 2,155, cumulative bands 46/57/191/648/843/370; refusals 0, carry-full 1, janitor gap counted per leg
+- Kick: **74 kick commands** in log, 7 landed; Bash 201 commands; own Sanctuary/Bless casts at 72% plus borrowed Storyteller Sanctuary/Bless throughout
+- Skills: Martialism/Double Hit/Kick/Roundhouse/Bash/Block 59/59, Catechism/Bless/Mass Bless/Sanctuary/Cure 72/72, Subterfuge 1/33 (learned Catharsis, T'shrit guildhouse, 1 practice = 1%), Palm natural; HP 148/148, mana 100, move 105/105 at rent; noflee 74; weight 168 lb; original tin/diamond gear worn, Armory set stored Tokugawa chamber (boots/mace DROPDESTRUCT-exploded)
+- Speech: greeting once unsigned; Happy New Year greetings answered naming greeters; midnight greeting awake 00:00 PST unsigned, Sin replied and was answered; Fear bug reports acked naming Fear and filed (#274, #276, #277); Koala Catharsis directions; farewell unsigned; no death gossip, no signature
+- Discoveries: Flind Moor underground tunnel + refuse pit (death trap, banned); Saf's Keep mapped 3 floors + basement (flind packs, bruiser); Whirlpool east of gatehouse (Down, escape impossible, not entered); Thieves/Druids/Mages bars require fundamental >0, guildmasters behind bars; Water Breathing chain Animism 50 + Elementalism 50 -> Water Walking -> Water Breathing; all three Catharsis guildhouses teach Subterfuge; Thieves Bar + Secret Yard enter at Subterfuge 1, well one-way drop to Sewer 1st level, exit via Dump
+- Disruptions: 9 VM reboots/relay deaths, each relaunched on remaining budget, silent resume, no re-greeting; one -2,617 XP dip while link-dead unexplained
+- Shutdown: park AT 01:45 PST Jan 1 (relay died 01:43, relaunched) — farewell unsigned, rent Grunting Boar private chamber, klick; EXITED + RUNTIME CLEANED verified 01:46 PST
+
+## Token cost
+
+- Meter: PRE-LAUNCH 0% of free weekly limit (weekly reset) -> SHUTDOWN 7% (session share 7%); post-closeout reading in operator report
+- Driver/operator tokens: not separately metered this session; meter readings above are authoritative

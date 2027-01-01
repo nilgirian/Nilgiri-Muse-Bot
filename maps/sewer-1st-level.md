@@ -99,3 +99,12 @@ two bends. The dark-passageway area needs a careful re-walk with
 ## Cross-area edges
 
 - Up from quadruple junction → **The Dump** {{Midgaard Northern Main City}}
+
+## Secret Yard well entry (session 161)
+Midgaard Thieves Bar (enter requires Subterfuge >0) -> south
+The Secret Yard -> well Down is a ONE-WAY drop ("impossible to
+climb back up") to The sewer entrance (N/S dark, no Up). Exit
+trace: south three-ways -> east triple -> east dark passageway
+/ west triple -> west three-ways -> west triple -> north
+quadruple junction under the dump -> up The Dump. A sewer pipe
+end dead-ends north of the triple junction.

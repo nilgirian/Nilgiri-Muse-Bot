@@ -115,3 +115,9 @@ approved — transit only, do not map or hunt there.
   self-defense (see above)
 - stray cat (B1/A1): "very tough battle" (odd)
 - short beautiful woman (D1): humanoid NPC, no engagement
+
+## Session 161 update
+C2 exits W/S only (re-verified). Swim refusals verbatim:
+"Ahh!! Scary water!!" and "You decide it would be too dangerous
+to swim in that water." East of West cairn: {{Flind Moor}} and
+{{Saf's Keep}}; Whirlpool Down unentered (no water breathing).
