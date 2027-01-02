@@ -402,6 +402,13 @@ looks like, what to do with leftover time.]
   operator. If the controller repeats or re-asks it during your leg,
   answer that. The pre-`klick` speech sweep likewise covers only
   speech from your own leg.
+- **REST, NEVER SLEEP (Fred, 2027-01-01):** the character rests to
+  recover, never sleeps. Gossip, speech, and bug reports are not
+  delivered to a sleeping character — reports addressed to the bot
+  while asleep never reach the log and go unacknowledged (Fear's
+  Vitality report, session 161). Regaining stats a little faster is
+  not worth missing listening and bug-filing work. If found sleeping,
+  wake at once and rest instead.
 - **Never sleep through the speech window (session 96, 2026-10-26):**
   long regen/rest batches are capped — check the log for speech at
   least every ~30 seconds of real time, even mid-rest. Session 96's
