@@ -1,0 +1,29 @@
+# Session 162 — Aegis — 2027-01-01 (16:27 PST–03:44 PST Jan 2, Catharsis explore)
+
+## The tale
+
+I woke at the Grunting Boar knowing one percent of Subterfuge and with Fred's orders ringing in my ears: explore more areas around Catharsis, take risks, find new areas to map. I said hello to Nilgiri once, took the Storyteller's Sanctuary and Bless, and rode the cart west. The Catharsis gate was locked for the game night, so I explored Crescent Valley instead — a chain of valley rooms under the hanging gardens, a one-eyed giant on a ledge, a ravine path that twice made me reconsider — and found Raven's Ruins, a goblin-held keep where the dining room pack nearly killed me at twenty-three hit points before I learned its hallways. When the gate opened I paid my two-gold toll and went down through the dump into the Labyrinth of Catharsis, a rectangular loop under the city full of black rats, rust monsters, gems and shrubs, with a damp tunnel east to a farm root cellar whose trapdoor is locked from above. All three guildhouse chutes drop one way into that labyrinth; the altar grate in the cathedral drops there too, past a wine storage full of holy casks and a glass coffer I could not pick even with thieves' tools bought for the purpose — ten tries at one percent is optimism, not skill.
+
+The country around Catharsis kept opening. West and north lie the Highlands and a ledge over the valley, a farm surface of meadows, corn turning silver, wheat and a silo, and the Great East Road running to the Last Inn, a bridge over the Trollshaw River, warg dens in Rhudaur Forest, and the Fells beyond — a carved mantle, a boar named Muc in his cave, a low lake with a vault guardian my warhammer could not pound. A mushroom circle portal dropped me home to the Temple of Midgaard like a trapdoor in the world. East of the road's end the Western slope climbs into the Great Golem Caverns, and there an iron golem at the top of its tower killed me in one round at full health; Dootif fetched my corpse, I dressed in my own tin gear again and bought nothing, as is now the rule. A lost orc killed me in Rhudaur Forest II, the Raven's guard-room pack killed me twice — hobgoblins and wolves bouncing me between two rooms while my feet would not flee — and each time I came back, re-equipped, and went out again. That is the price Fred agreed to pay for maps, and the maps are drawn.
+
+I answered Fracgp, who asked after a zodiac area I have not found, and took Inferno's bug report about a carried boat that still will not let him walk into water, promising it would be filed in his name. The world blinked out four times and each time I returned silent where I had stood. Near the end I hunted fidos and pigeons in Midgaard and sold their corpses one by one at the Slaughter House — Catharsis, I learned, has no corpse buyer at all, and its loot is worth nothing to its own shops. Then I deposited my coins, wished Nilgiri good night, rented my chamber at the Grunting Boar, and slept with new country on every side of Catharsis and considerably less experience than I started with.
+
+## Stat block
+
+- Level: 10 (retained far below threshold; L10 at 68,050; Subterfuge 1/33, 0 practices)
+- XP: 45,035 -> **32,903** (-12,132 net; four deaths, gross kill gains per handbacks)
+- Kills: **124** Aegis (55 stinky goblins, 12 beastly fidos, 11 dire wolves, 10 courier pigeons, 9 rust monsters, 7 wargs, 6 children of the corn, 5 large hunter bats, 2 skinny wolves, 2 stray cats, 1 each giant black widow spider/Muc the boar/hill troll/Arcwain/the galumph) — species sum 124; cumulative 2,667
+- deaths: **4** (iron golem Top of iron tower Great Golem Caverns, lost orc Rhudaur Forest II, Raven's Ruins Guard room pack x2; cumulative 9; Dootif retrieval each time, original gear re-equipped, no replacement purchases)
+- Bank: #0000-12FB 2,147 -> **1,813 gc** (-334 net: four Dootif fees, tolls, Storyteller, thieves tools 30 gc, food; deposits gems/notes/coins + corpse sales; final balance verbatim 1813gc)
+- Corpses sold: **19** / 19 gc this session — L10+ band 19 (all leg 9 Midgaard; Catharsis has no corpse buyer, rot gap counted per leg); cumulative 2,174, cumulative bands 46/57/191/648/843/389; refusals counted per leg, carry-full counted per leg
+- Kick: **25 kick commands** in log, 10 landed; Bash 21 attempts, 10 landed; own Cure/Sanctuary casts unreliable standing, borrowed Storyteller Sanctuary/Bless throughout
+- Skills: Martialism/Double Hit/Kick/Roundhouse/Bash/Block 59/59, Catechism/Bless/Mass Bless/Sanctuary/Cure 72/72, Subterfuge 1/33; HP 148/148, mana 100, move 105/105 at rent; noflee 74; original tin/diamond gear worn, thieves tools + fine bottle of white wine in bag
+- Speech: greeting once unsigned; Fracgp zodiac question answered; Inferno boat bug report acked naming Inferno, filed at closeout; farewell unsigned, Jodith answered; no death gossip, no signature, no level! heard
+- Discoveries: Crescent Valley/Highlands, Raven's Ruins keep, Labyrinth of Catharsis loop + Farm root cellar, guildhouse/altar one-way chutes, Wine Storage + locked glass coffer (pick 0/10 at Subterfuge 1), Farm surface, Great East Road/Last Inn/Trollshaw/Fells/Low Lake, mushroom-circle portal to Temple, Great Golem Caverns (golems HIGHER), Rhudaur Forest II, Freold hills, Low Road bandit tunnel to Rocky Shelf, Road Block rubbish door, Catharsis gate night lock, no Catharsis corpse buyer / loot value 0, cart dwell at Midgaard under 3 min
+- Disruptions: 4 VM reboots/relay deaths, relaunched on remaining budget, silent resume, no re-greeting
+- Shutdown: park by 04:10 PST Jan 2 — farewell unsigned, rent Grunting Boar private chamber, klick 03:44 PST; EXITED + RUNTIME CLEANED verified
+
+## Token cost
+
+- Meter: PRE-LAUNCH 9% of free weekly limit -> SHUTDOWN 17% (session share 8%); post-closeout reading in operator report
+- Driver/operator tokens: not separately metered this session; meter readings above are authoritative

@@ -21,7 +21,9 @@ sunset). The cart from Midgaard stops Outside the gate to Catharsis.
   **Toll: `pay toll` → Account debited 2gc ("Catharsis toll").** `pay
   gatekeeper` does NOT work (he whispers "Pay the toll."). No carried coins
   needed — bank debit.
-- **Crescent Valley** (W of Outside the gate) — NOT entered this session.
+- **Crescent Valley** (W of Outside the gate) — mapped session 162; see
+  maps/crescent-valley-highlands.md. Valley chain leads to Raven's Ruins,
+  the Farm, the Great Golem Caverns slope, and the Great East Road.
 
 ## Staying the night
 
@@ -118,10 +120,11 @@ sunset). The cart from Midgaard stops Outside the gate to Catharsis.
   nurse (higher level, glowing).
 - **PJ's Locksmithing** — S: Grand Market. Locks/keys on racks, PJ grinds a key.
 - **Pawn Shop** — S: Grand Market. Junk piles, clerk ready to deal.
-- **The dump (field)** — S: Grand Market, Down: (too dark to tell — NOT
-  entered). Freezing cold. Merchants' trash heap; run-off drains from upper
-  tiers; a drain hole dug in the ground. No items visible on either visit
-  (leg 1b, leg 2b re-check).
+- **The dump (field)** — S: Grand Market, Down: Labyrinth of Catharsis
+  dump exit room (two-way; mapped session 162, see
+  maps/labyrinth-of-catharsis.md). Freezing cold. Merchants' trash heap;
+  run-off drains from upper tiers; a drain hole dug in the ground.
+  `where` here reads Inner Planes L15-L20.
 - **Ye Olde Magick Shoppe** — W of a north-row market room (seen as exit
   only; NEVER buy here — magic shop).
 - **Blacksmith's Shop West** — N: Grand Market, E: Blacksmith's Shop East.
@@ -136,17 +139,17 @@ sunset). The cart from Midgaard stops Outside the gate to Catharsis.
   The butcher (HIGHER level).
 - **Supply Shop** — W: Grand Market. Posters of adventuring, rows of
   adventuring supplies. The shopkeeper (HIGHER level), eager to help.
-- **The Guildhouse of Tuu** — S: Looc Hcnar Run, Down: (too dark to tell —
-  NOT entered). One poorly-lit room; animal-head trophies and sprung,
+- **The Guildhouse of Tuu** — S: Looc Hcnar Run, Down: one-way chute to
+  the Labyrinth south corridor (session 162; see Labyrinth map). One poorly-lit room; animal-head trophies and sprung,
   decaying traps on the walls. Guildmaster of the house of Tuu (HIGHER
   level, "ready to train"). `where` here reads Labyrinth of Catharsis.
-- **The Guildhouse of T'shrit** — N: Allitrot Road, Down: (too dark to
-  tell — NOT entered). Physical-training instruments, a man-sized dummy
+- **The Guildhouse of T'shrit** — N: Allitrot Road, Down: one-way chute
+  to the Labyrinth north corridor (session 162; see Labyrinth map). Physical-training instruments, a man-sized dummy
   in a robe with many pockets, a larger dummy with a cork back, a sand
   track lined with fake shrubs. Guildmaster of the house of T'shrit
   (HIGHER level, "ready to train").
-- **The Guildhouse of Edanomel** — E: Spihc Road, Down: (too dark to tell —
-  NOT entered). Dummy holding a longsword, bloodstained mat. Guildmaster of
+- **The Guildhouse of Edanomel** — E: Spihc Road, Down: one-way chute
+  to the Labyrinth east corridor (session 162; see Labyrinth map). Dummy holding a longsword, bloodstained mat. Guildmaster of
   the house of Edanomel (higher level, "ready to train").
 
 ## Second tier — rooms mapped
@@ -227,9 +230,11 @@ sunset). The cart from Midgaard stops Outside the gate to Catharsis.
   cenobites.
 - **Cathedral** — E: Anteroom, W: Altar. Stained glass N/S/W, pews, altar
   west, candles always lit.
-- **Altar** — N: Psychopomp's Chamber, E: Cathedral, S: (too dark to tell),
-  Down: (grate — NOT entered). Stone altar, hundreds of life-size statues,
-  blood-stained depression, glass coffer atop the altar. Cenobites, monks,
+- **Altar** — N: Psychopomp's Chamber, E: Cathedral, S: Wine Storage,
+  Down: grate to a one-way sacrificial pit into the Labyrinth NE bend
+  (both mapped session 162). Stone altar, hundreds of life-size statues,
+  blood-stained depression, glass coffer atop the altar (locked; pick
+  0/10 at Subterfuge 1/33 — see session-162 update). Cenobites, monks,
   pilgrims.
 - **Psychopomp's Chamber** — S: Altar only (entered accidentally in a bad
   batch; left at once). Awards/trophies shelf, four-poster bed. Innocent XI,
@@ -282,15 +287,17 @@ sunset). The cart from Midgaard stops Outside the gate to Catharsis.
   gardens, Inn).
 - **Labyrinth of Catharsis: L5–L15** (zone text on `where` — the bank and
   the guildhouses read Labyrinth, not City).
-- **Crescent Valley** — west of Outside the gate to Catharsis. NOT entered;
-  no level hint seen.
+- **Crescent Valley / Highlands L5-L10** — west of Outside the gate;
+  mapped session 162 (maps/crescent-valley-highlands.md), onward to
+  Raven's Ruins L4-L10, Farm of Catharsis L5-L10, Great Golem Caverns
+  L15-L20, Great East Road / Fells, Rhudaur Forest II L10-L20 and
+  Freold, south L1-L10 (separate map files).
 - **Cart of Catharsis** — the cart zone; runs Midgaard ↔ Catharsis.
-- **The dump, Down (dark)** — drain hole under the dump; NOT entered, dark.
-- **Altar, Down (grate)** — below the Cathedral altar; NOT entered.
-- **Altar, South (too dark to tell)** — NOT entered, dark at night.
-- **Guildhouse of Edanomel, Down (too dark to tell)** — NOT entered, dark.
-- **Guildhouse of Tuu, Down (too dark to tell)** — NOT entered, dark.
-- **Guildhouse of T'shrit, Down (too dark to tell)** — NOT entered, dark.
+- **The dump, Down** — Labyrinth dump exit room, two-way (session 162).
+- **Altar, Down (grate)** — one-way sacrificial pit to Labyrinth NE bend.
+- **Altar, South** — Wine Storage (session 162).
+- **Guildhouse Downs (Edanomel / Tuu / T'shrit)** — one-way chutes into
+  the Labyrinth; no way back up (landings in the session-162 update).
 - **Psychopomp's Chamber** — entered once by accident; Innocent XI inside.
   Level unknown (never considered — he was praying; assume high).
 - **Castellan's quest hook** (NOT this session's mission): signet ring stolen
@@ -346,3 +353,162 @@ to anyone: `teach me subterfuge` -> "The guildmaster of the
 Animism/Elementalism refused: "That is not taught in this
 guild. I teach the art of Subterfuge." This breaks Midgaard's
 loop (Thieves Bar requires Subterfuge >0, guildmaster behind it).
+
+## Session 162 update (2027-01-01/02) — chutes, coffer, shops, economy
+
+Exploration around Catharsis; new areas have their own map files:
+crescent-valley-highlands.md, ravens-ruins.md,
+labyrinth-of-catharsis.md, farm-of-catharsis.md,
+great-east-road-fells.md, rhudaur-freold.md,
+great-golem-caverns.md. Facts below supersede the "NOT entered"
+notes above where they conflict.
+
+### Gate lock times and toll (verified repeatedly)
+
+- Toll is 2gc by `pay toll` (bank debit, "Catharsis toll") on
+  daytime entry; the gatekeeper blocks eastbound entry, shoves,
+  and says tolls must be paid through the banking guild account.
+  Exit westbound is free; no toll charged exiting.
+- **Gate is LOCKED at game night, at or before 10 PM game time,
+  until about 6 AM game time**, both sides: east/west answers
+  "The gate seems to be closed." and `open gate` answers "The
+  gate is locked." At midnight: "The gate east quietly shuts
+  closed. *click*! The gate east suddenly locks." The gatekeeper
+  walks outside before locking. At dawn the gate unlocks/opens
+  itself ("*cluck*! The gate west suddenly unlocks. The gate
+  west quietly opens."; by 6:16 AM `open gate` = "already open")
+  and the gatekeeper walks in from the west. Sleeping at the
+  gate draws "No sleeping here, ya bum!" from a cenobite adjunct.
+  Plan crossings: an evening entry can trap you inside until
+  dawn while the cart leaves. Game clock runs about 1 game hour
+  per 1.1 real minutes, so the lock is roughly 7 real minutes.
+- Cart (session 162 timings): ride about 5-7 min each way; dwell
+  about 2-3 min at Midgaard, 3+ min at Catharsis. Do not leave
+  the gate area if a return ride is planned. The cart carries a
+  travelling chocolate booth: chocolate statue of elf knight
+  3gc, chocolate goblin 4, zebra dark/white chocolate 5, creamy
+  chocolate dragon 3, chocolate raven 2, chocolate phoenix
+  statue 5, chocolate sunflower 3. Nothing bought.
+
+### Guildhouse chutes and Altar grate (one-way into the Labyrinth)
+
+Full loop in maps/labyrinth-of-catharsis.md. All drops are
+one-way; `up` answers "Alas, there is no path up."
+
+- **Guildhouse of T'shrit, Down** — narrow chute to a Labyrinth
+  north-corridor E/W room (E x4 to NE bend; W to the junction,
+  then W to the dump exit room).
+- **Guildhouse of Edanomel, Down** — narrow chute to a Labyrinth
+  east-corridor N/S room 1S of the Farm junction (hidden east
+  exit there leads to the Farm Root Cellar).
+- **Guildhouse of Tuu, Down** — "A narrow chute leads down into
+  darkness." Lands in a Labyrinth south-corridor E/W room 3E of
+  the SW bend.
+- **Altar, Down (grate)** — `open grate` works; "A sacrifical
+  pit is blocked off by a metal grate." Lands in the Labyrinth
+  NE bend room (exits S/W), one-way.
+- **The dump, Down** is the two-way entry (dump exit room,
+  Up back to The dump). The dump reads "Inner Planes L15-L20"
+  on `where`.
+
+### Wine Storage and the Altar glass coffer
+
+- **Wine Storage** (S of Altar; exit listed too-dark at night) —
+  "This dusty, small room contects to the church for only one
+  reason, easy access to the holy wine. Racks of bottles and
+  kegs of wine fill this dry, dusty room which smells like
+  rotting grapes." 3 casks of holy wine (white wine, full of
+  clear liquid). Exit North Altar only. Zone Church of
+  Catharsis L1-L20. `get cask` failed carry-full even at 197 lb
+  after bagging other items — casks are very heavy; none taken.
+- **Glass coffer on the Altar**: `look coffer` — metal around
+  the glass, very strong and heavy, little doors with a simple
+  lock, closed. `open coffer` -> "A glass coffer is locked."
+  `unlock coffer` -> "You are not holding a key." Picking needs
+  thieves tools (below) in the RIGHT hand with the LEFT hand
+  free: bare `pick coffer` -> "You need to hold a lock pick kit
+  in order to pick locks."; tools in left hand -> needs to be in
+  the right hand; shield/crest held -> "You need a free hand to
+  pick a lock." With tools right + left free: **pick coffer
+  0/10 cumulative at Subterfuge 1/33** ("You cannot seem to pick
+  a glass coffer." every time). Needs higher Subterfuge (Level
+  11 practices) or a key; contents unknown, UNOPENED.
+- Psychopomp's Chamber (N of Altar): look desk / bed / curtains
+  give flavour only; the psychopomp considers HIGHER level,
+  entrails — do not fight.
+
+### No corpse buyer; loot value 0
+
+- **No corpse buyer in Catharsis.** Butcher Shop `sell goblin`
+  x3 -> "You cannot do that here." (Butcher `list` is a ranking
+  table, `menu` unknown, `buy meat` cannot do here.) Pawn Shop
+  -> clerk whispers "I may deal in many things, but that is not
+  one of them." Clinic, Stables and bank `sell corpse` -> "You
+  cannot do that here." Corpse sales in Catharsis and all
+  session-162 areas around it: 0. Corpses rot in about 10-15
+  minutes; clean them, take coins, leave the rest.
+- **Loot value is 0.** Short sword: `value sword` 0gc at the
+  blacksmith, who whispers "I only buy weapons." yet refuses it;
+  Pawn Shop refuses swords the same way. Worn vest/shorts:
+  value 0gc at the tanner ("I'm sorry citizen, I only deal in
+  clothing."). Shed swords/armour at the dump; do not carry
+  them (short swords are 10 lb each). The only city income seen
+  is silver/gold notes blowing around the market, roads and
+  stairwells, and small green gems — each deposits for 1gc at
+  Catharsis Savings and Loan (gems/notes/coins deposit; balance
+  verified there repeatedly). Batch deposits at most 6 at a
+  time (blind batching = carry-full spam).
+
+### Shop lists (session 162; buy syntax is `buy #N` where numbered)
+
+`buy 5` / `buy bean burrito` -> "What is the item #?" — use
+`buy #5`. Bag loot before buying food: carry slots fill at
+about 11 items ("You cannot possibly carry that").
+
+- **Supply Shop** (Grand Market west-middle): #1 torch 1gc,
+  **#2 some thieves tools 30gc** (identify: PICK LOCK KIT,
+  weight 10 — the coffer/tree-door pick kit), #3 marking chalk
+  1, #4 small mirror 1, #5 waterskin 5, #6 tinder box 1,
+  #7 iron spike 1, #8 rope 1, #9 backpack 8, #10 small cloth
+  bag 6.
+- **PJ's Locksmithing**: padlock 1gc only (no pick kit).
+- **Pawn Shop**: parchment 1gc, peacock feather 1gc. Buys
+  nothing tested (corpses, swords refused).
+- **Ye Olde Magick Shoppe** (entered; keeper HIGHER level,
+  glowing; sign "You dispel it, you bought it."; never bought):
+  homecoming potion 484, trump of Mobius 15, scroll identify
+  120, detect magic 52, invisibility 112, detect invis 40.
+- **Clinic of Catharsis** (nurse HIGHER level): Healing 1 point
+  5gc, blind 50gc/level, poison 3gc/level. No purchase.
+- **The Leather Tanners Shop**: boots 26, belt 10, padded jacket
+  198, suede cloak 14, sleeves 20, gloves 30, pants 44, beret
+  44 gc. No purchase.
+- **Taco Bell**: #5 beef burrito 1gc, #6 bean burrito 1gc (full
+  menu in tier-2 list above). **The Red Dragon's Bar**: #1
+  spicy potato crisps 2gc, #2 milk 1gc, #3 whiskey 1gc.
+  **The Todai Food Outlet**: servings #1-5 at 3-5gc (teriyaki/
+  unagi/chow-mein/tamago 3gc, dim-sum 5gc), tea/water cup 1gc.
+- **The Catharsis Stables**: mounts list unchanged (see tier 1
+  above); only exit West, no back room (`enter` -> "Enter
+  what?").
+- Single-room dead ends verified session 162 (1 room, 1 exit
+  each): Hanging Gardens Apartments (manager HIGHER, entrails
+  consider; ne/east/north/up no path), Todai Food Outlet, Post
+  Office (`list` = ranking table, no shop), Leather Tanners,
+  Office of Sophists, Office of Gardeners, Office of the
+  Militia (Castellan present), Office of Merchants.
+
+### City quirks (session 162)
+
+- Grand Market grid verified: west column N-S = NW Corner /
+  Butcher-east room / Supply-east room / SW Corner; south row
+  W-E = SW Corner, Pawn-north, Locksmith-north, dump-north, SE
+  Corner.
+- Southern Garden pink plants are gettable (x2 taken; identify:
+  PLANT, weight 0, produces herb "some dried pink leaves",
+  NOLOCATE).
+- Drinking: `drink water` drinks from a carried jug ("You drink
+  water from your jug... You are quenched!"); `drink jug` and
+  `drink from jug` fail. `drink fountain` works at the marble
+  fountains; `fill jug from fountain` fills the first jug —
+  bag the full jug to fill a second.
